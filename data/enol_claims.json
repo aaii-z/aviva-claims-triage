@@ -1,0 +1,2828 @@
+[
+  {
+    "claim_id": "CLM-2026-000001",
+    "enol_timestamp": "2026-03-23T08:00:00Z",
+    "policy": {
+      "policy_number": "POL-100000",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1000",
+      "name": "Redacted",
+      "vulnerability_flag": true
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T07:51:00Z",
+      "location": "A47, Norwich",
+      "circumstances_text": "I was stationary in traffic when a car struck my rear bumper.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Vauxhall",
+      "model": "Corsa",
+      "year": 2025,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "AXA",
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239847",
+      "created_at": "2026-03-23T08:02:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000002",
+    "enol_timestamp": "2026-03-23T08:11:00Z",
+    "policy": {
+      "policy_number": "POL-100001",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1001",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T07:12:00Z",
+      "location": "Birmingham A38",
+      "circumstances_text": "While turning right at a junction, another vehicle emerged and we collided.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2025,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "RSA",
+      "number_of_vehicles": 2,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "nearside wing"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239848",
+      "created_at": "2026-03-23T08:13:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000003",
+    "enol_timestamp": "2026-03-23T08:22:00Z",
+    "policy": {
+      "policy_number": "POL-100002",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1002",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T08:07:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+      "police_reported": true
+    },
+    "vehicle": {
+      "make": "Mercedes-Benz",
+      "model": "A-Class",
+      "year": 2019,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Esure",
+      "number_of_vehicles": 2,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239849",
+      "created_at": "2026-03-23T08:24:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000004",
+    "enol_timestamp": "2026-03-23T08:33:00Z",
+    "policy": {
+      "policy_number": "POL-100003",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1003",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T07:40:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2024,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "Esure",
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239850",
+      "created_at": "2026-03-23T08:35:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000005",
+    "enol_timestamp": "2026-03-23T08:44:00Z",
+    "policy": {
+      "policy_number": "POL-100004",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1004",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T08:05:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "My car was parked legally when it was hit by an unknown vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2023,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "LV=",
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239851",
+      "created_at": "2026-03-23T08:46:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000006",
+    "enol_timestamp": "2026-03-23T08:55:00Z",
+    "policy": {
+      "policy_number": "POL-100005",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1005",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T08:00:00Z",
+      "location": "Glasgow M8",
+      "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+      "police_reported": true
+    },
+    "vehicle": {
+      "make": "Mercedes-Benz",
+      "model": "A-Class",
+      "year": 2020,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "AXA",
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "bonnet"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239852",
+      "created_at": "2026-03-23T08:57:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000007",
+    "enol_timestamp": "2026-03-23T09:06:00Z",
+    "policy": {
+      "policy_number": "POL-100006",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1006",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T07:56:00Z",
+      "location": "Glasgow M8",
+      "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "i30",
+      "year": 2018,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "policyholder",
+      "details": "Bruising reported by policyholder",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "rear bumper"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239853",
+      "created_at": "2026-03-23T09:08:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000008",
+    "enol_timestamp": "2026-03-23T09:17:00Z",
+    "policy": {
+      "policy_number": "POL-100007",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1007",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T08:58:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2020,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "Admiral",
+      "number_of_vehicles": 2,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": null
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239854",
+      "created_at": "2026-03-23T09:19:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000009",
+    "enol_timestamp": "2026-03-23T09:28:00Z",
+    "policy": {
+      "policy_number": "POL-100008",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1008",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T08:02:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+      "police_reported": true
+    },
+    "vehicle": {
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2025,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Ageas",
+      "number_of_vehicles": 3,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": 4127
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239855",
+      "created_at": "2026-03-23T09:30:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000010",
+    "enol_timestamp": "2026-03-23T09:39:00Z",
+    "policy": {
+      "policy_number": "POL-100009",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1009",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T09:32:00Z",
+      "location": "M25, J10-11",
+      "circumstances_text": "Vehicle was vandalised overnight and the culprit left the scene.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Vauxhall",
+      "model": "Corsa",
+      "year": 2022,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": 504
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239856",
+      "created_at": "2026-03-23T09:41:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000011",
+    "enol_timestamp": "2026-03-23T09:50:00Z",
+    "policy": {
+      "policy_number": "POL-100010",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1010",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T09:29:00Z",
+      "location": "Glasgow M8",
+      "circumstances_text": "I was stationary in traffic when a car struck my rear bumper.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2015,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "LV=",
+      "number_of_vehicles": 3,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "nearside wing"
+      ],
+      "estimated_repair_cost_gbp": 6267
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239857",
+      "created_at": "2026-03-23T09:52:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000012",
+    "enol_timestamp": "2026-03-23T10:01:00Z",
+    "policy": {
+      "policy_number": "POL-100011",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1011",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T08:50:00Z",
+      "location": "Glasgow M8",
+      "circumstances_text": "While turning right at a junction, another vehicle emerged and we collided.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Hyundai",
+      "model": "i30",
+      "year": 2025,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "RSA",
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": 7737
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239858",
+      "created_at": "2026-03-23T10:03:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000013",
+    "enol_timestamp": "2026-03-23T10:12:00Z",
+    "policy": {
+      "policy_number": "POL-100012",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1012",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T09:58:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2017,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Esure",
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "bonnet"
+      ],
+      "estimated_repair_cost_gbp": 2164
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239859",
+      "created_at": "2026-03-23T10:14:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000014",
+    "enol_timestamp": "2026-03-23T10:23:00Z",
+    "policy": {
+      "policy_number": "POL-100013",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1013",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T10:06:00Z",
+      "location": "Bristol A4",
+      "circumstances_text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2023,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "Hastings",
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 14430
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239860",
+      "created_at": "2026-03-23T10:25:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000015",
+    "enol_timestamp": "2026-03-23T10:34:00Z",
+    "policy": {
+      "policy_number": "POL-100014",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1014",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T10:16:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "My car was parked legally when it was hit by an unknown vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Ford",
+      "model": "Focus",
+      "year": 2024,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": 2193
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239861",
+      "created_at": "2026-03-23T10:36:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000016",
+    "enol_timestamp": "2026-03-23T10:45:00Z",
+    "policy": {
+      "policy_number": "POL-100015",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1015",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T09:17:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2017,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Allianz",
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "rear bumper"
+      ],
+      "estimated_repair_cost_gbp": 14438
+    },
+    "attachments": [],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239862",
+      "created_at": "2026-03-23T10:47:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000017",
+    "enol_timestamp": "2026-03-23T10:56:00Z",
+    "policy": {
+      "policy_number": "POL-100016",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1016",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T10:03:00Z",
+      "location": "A47, Norwich",
+      "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2016,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 17141
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239863",
+      "created_at": "2026-03-23T10:58:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000018",
+    "enol_timestamp": "2026-03-23T11:07:00Z",
+    "policy": {
+      "policy_number": "POL-100017",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1017",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T10:22:00Z",
+      "location": "A47, Norwich",
+      "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2022,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": null,
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 10222
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239864",
+      "created_at": "2026-03-23T11:09:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000019",
+    "enol_timestamp": "2026-03-23T11:18:00Z",
+    "policy": {
+      "policy_number": "POL-100018",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1018",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T09:54:00Z",
+      "location": "M25, J10-11",
+      "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2016,
+      "commercial_use": true,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": null,
+      "number_of_vehicles": 2,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 5053
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239865",
+      "created_at": "2026-03-23T11:20:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000020",
+    "enol_timestamp": "2026-03-23T11:29:00Z",
+    "policy": {
+      "policy_number": "POL-100019",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1019",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T09:59:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "Vehicle was vandalised overnight and the culprit left the scene.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Mercedes-Benz",
+      "model": "A-Class",
+      "year": 2018,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "rear bumper",
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": 2455
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239866",
+      "created_at": "2026-03-23T11:31:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000021",
+    "enol_timestamp": "2026-03-23T11:40:00Z",
+    "policy": {
+      "policy_number": "POL-100020",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1020",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T11:04:00Z",
+      "location": "Birmingham A38",
+      "circumstances_text": "I was stationary in traffic when a car struck my rear bumper.",
+      "police_reported": true
+    },
+    "vehicle": {
+      "make": "Kia",
+      "model": "Sportage",
+      "year": 2015,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": null,
+      "number_of_vehicles": 2,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "nearside wing"
+      ],
+      "estimated_repair_cost_gbp": 12690
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239867",
+      "created_at": "2026-03-23T11:42:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000022",
+    "enol_timestamp": "2026-03-23T11:51:00Z",
+    "policy": {
+      "policy_number": "POL-100021",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1021",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T11:29:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "While turning right at a junction, another vehicle emerged and we collided.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2022,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": null,
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "rear bumper"
+      ],
+      "estimated_repair_cost_gbp": 6105
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239868",
+      "created_at": "2026-03-23T11:53:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000023",
+    "enol_timestamp": "2026-03-23T12:02:00Z",
+    "policy": {
+      "policy_number": "POL-100022",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1022",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T11:51:00Z",
+      "location": "M25, J10-11",
+      "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2019,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 3,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 5525
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239869",
+      "created_at": "2026-03-23T12:04:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000024",
+    "enol_timestamp": "2026-03-23T12:13:00Z",
+    "policy": {
+      "policy_number": "POL-100023",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1023",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T11:49:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+      "police_reported": true
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2018,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": 12761
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239870",
+      "created_at": "2026-03-23T12:15:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000025",
+    "enol_timestamp": "2026-03-23T12:24:00Z",
+    "policy": {
+      "policy_number": "POL-100024",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1024",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T10:54:00Z",
+      "location": "M25, J10-11",
+      "circumstances_text": "My car was parked legally when it was hit by an unknown vehicle.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "BMW",
+      "model": "3 Series",
+      "year": 2019,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "policyholder",
+      "details": "Bruising reported by policyholder",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": 1853
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239871",
+      "created_at": "2026-03-23T12:26:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000026",
+    "enol_timestamp": "2026-03-23T12:35:00Z",
+    "policy": {
+      "policy_number": "POL-100025",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1025",
+      "name": "Redacted",
+      "vulnerability_flag": true
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T11:38:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2016,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "nearside wing"
+      ],
+      "estimated_repair_cost_gbp": 7955
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239872",
+      "created_at": "2026-03-23T12:37:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000027",
+    "enol_timestamp": "2026-03-23T12:46:00Z",
+    "policy": {
+      "policy_number": "POL-100026",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1026",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T12:13:00Z",
+      "location": "A47, Norwich",
+      "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2020,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": 19083
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239873",
+      "created_at": "2026-03-23T12:48:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000028",
+    "enol_timestamp": "2026-03-23T12:57:00Z",
+    "policy": {
+      "policy_number": "POL-100027",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1027",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T12:30:00Z",
+      "location": "Sheffield Parkway",
+      "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "BMW",
+      "model": "3 Series",
+      "year": 2019,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "LV=",
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "front bumper"
+      ],
+      "estimated_repair_cost_gbp": 21570
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239874",
+      "created_at": "2026-03-23T12:59:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000029",
+    "enol_timestamp": "2026-03-23T13:08:00Z",
+    "policy": {
+      "policy_number": "POL-100028",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1028",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T13:03:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "Audi",
+      "model": "A3",
+      "year": 2023,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Ageas",
+      "number_of_vehicles": 3,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": 10646
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239875",
+      "created_at": "2026-03-23T13:10:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000030",
+    "enol_timestamp": "2026-03-23T13:19:00Z",
+    "policy": {
+      "policy_number": "POL-100029",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1029",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T12:10:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "Vehicle was vandalised overnight and the culprit left the scene.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2024,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 5934
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239876",
+      "created_at": "2026-03-23T13:21:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000031",
+    "enol_timestamp": "2026-03-23T13:30:00Z",
+    "policy": {
+      "policy_number": "POL-100030",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1030",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T12:47:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "I was stationary in traffic when a car struck my rear bumper.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2020,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "LV=",
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 13861
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239877",
+      "created_at": "2026-03-23T13:32:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000032",
+    "enol_timestamp": "2026-03-23T13:41:00Z",
+    "policy": {
+      "policy_number": "POL-100031",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1031",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T13:00:00Z",
+      "location": "Cardiff A48",
+      "circumstances_text": "While turning right at a junction, another vehicle emerged and we collided.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2024,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "RSA",
+      "number_of_vehicles": 3,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 14242
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239878",
+      "created_at": "2026-03-23T13:43:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000033",
+    "enol_timestamp": "2026-03-23T13:52:00Z",
+    "policy": {
+      "policy_number": "POL-100032",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1032",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T12:49:00Z",
+      "location": "Bristol A4",
+      "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2016,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Hastings",
+      "number_of_vehicles": 3,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 8984
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239879",
+      "created_at": "2026-03-23T13:54:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000034",
+    "enol_timestamp": "2026-03-23T14:03:00Z",
+    "policy": {
+      "policy_number": "POL-100033",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1033",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T13:30:00Z",
+      "location": "Oxford city centre",
+      "circumstances_text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2025,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Ageas",
+      "number_of_vehicles": 3,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "doors"
+      ],
+      "estimated_repair_cost_gbp": 13816
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239880",
+      "created_at": "2026-03-23T14:05:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000035",
+    "enol_timestamp": "2026-03-23T14:14:00Z",
+    "policy": {
+      "policy_number": "POL-100034",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1034",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T13:13:00Z",
+      "location": "Sheffield Parkway",
+      "circumstances_text": "My car was parked legally when it was hit by an unknown vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "year": 2021,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "doors"
+      ],
+      "estimated_repair_cost_gbp": 9902
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239881",
+      "created_at": "2026-03-23T14:16:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000036",
+    "enol_timestamp": "2026-03-23T14:25:00Z",
+    "policy": {
+      "policy_number": "POL-100035",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1035",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T13:00:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2021,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Zurich",
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "rear bumper",
+        "boot lid"
+      ],
+      "estimated_repair_cost_gbp": 11647
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239882",
+      "created_at": "2026-03-23T14:27:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000037",
+    "enol_timestamp": "2026-03-23T14:36:00Z",
+    "policy": {
+      "policy_number": "POL-100036",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1036",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:04:00Z",
+      "location": "M25, J10-11",
+      "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "BMW",
+      "model": "3 Series",
+      "year": 2019,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "policyholder",
+      "details": "Bruising reported by policyholder",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 8534
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239883",
+      "created_at": "2026-03-23T14:38:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000038",
+    "enol_timestamp": "2026-03-23T14:47:00Z",
+    "policy": {
+      "policy_number": "POL-100037",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1037",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T13:57:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "Audi",
+      "model": "A3",
+      "year": 2020,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Zurich",
+      "number_of_vehicles": 2,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": true
+    },
+    "damage": {
+      "areas": [
+        "front bumper",
+        "radiator"
+      ],
+      "estimated_repair_cost_gbp": 4640
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239884",
+      "created_at": "2026-03-23T14:49:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000039",
+    "enol_timestamp": "2026-03-23T14:58:00Z",
+    "policy": {
+      "policy_number": "POL-100038",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1038",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:32:00Z",
+      "location": "Glasgow M8",
+      "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2017,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Zurich",
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 7571
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239885",
+      "created_at": "2026-03-23T15:00:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000040",
+    "enol_timestamp": "2026-03-23T15:09:00Z",
+    "policy": {
+      "policy_number": "POL-100039",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1039",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:41:00Z",
+      "location": "A47, Norwich",
+      "circumstances_text": "Vehicle was vandalised overnight and the culprit left the scene.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Audi",
+      "model": "A3",
+      "year": 2023,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "bonnet"
+      ],
+      "estimated_repair_cost_gbp": 5765
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239886",
+      "created_at": "2026-03-23T15:11:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000041",
+    "enol_timestamp": "2026-03-23T15:20:00Z",
+    "policy": {
+      "policy_number": "POL-100040",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1040",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:31:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "I was stationary in traffic when a car struck my rear bumper.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Audi",
+      "model": "A3",
+      "year": 2018,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Hastings",
+      "number_of_vehicles": 3,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "rear bumper"
+      ],
+      "estimated_repair_cost_gbp": 12266
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239887",
+      "created_at": "2026-03-23T15:22:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000042",
+    "enol_timestamp": "2026-03-23T15:31:00Z",
+    "policy": {
+      "policy_number": "POL-100041",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1041",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:27:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "While turning right at a junction, another vehicle emerged and we collided.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2014,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "AXA",
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "nearside wing"
+      ],
+      "estimated_repair_cost_gbp": 8958
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239888",
+      "created_at": "2026-03-23T15:33:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000043",
+    "enol_timestamp": "2026-03-23T15:42:00Z",
+    "policy": {
+      "policy_number": "POL-100042",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1042",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:47:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "BMW",
+      "model": "3 Series",
+      "year": 2015,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "Admiral",
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 10633
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239889",
+      "created_at": "2026-03-23T15:44:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000044",
+    "enol_timestamp": "2026-03-23T15:53:00Z",
+    "policy": {
+      "policy_number": "POL-100043",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1043",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:24:00Z",
+      "location": "Birmingham A38",
+      "circumstances_text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "Peugeot",
+      "model": "208",
+      "year": 2023,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "Hastings",
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "doors"
+      ],
+      "estimated_repair_cost_gbp": 10472
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239890",
+      "created_at": "2026-03-23T15:55:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000045",
+    "enol_timestamp": "2026-03-23T16:04:00Z",
+    "policy": {
+      "policy_number": "POL-100044",
+      "brand": "Aviva",
+      "cover_type": "Comprehensive"
+    },
+    "customer": {
+      "customer_id": "CUST-1044",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T14:53:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "My car was parked legally when it was hit by an unknown vehicle.",
+      "police_reported": true,
+      "police_report_reference": null
+    },
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2015,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "policyholder",
+      "details": "Bruising reported by policyholder",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 14777
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239891",
+      "created_at": "2026-03-23T16:06:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000046",
+    "enol_timestamp": "2026-03-23T16:15:00Z",
+    "policy": {
+      "policy_number": "POL-100045",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1045",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T15:13:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2023,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "Zurich",
+      "number_of_vehicles": 2,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 14810
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239892",
+      "created_at": "2026-03-23T16:17:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000047",
+    "enol_timestamp": "2026-03-23T16:26:00Z",
+    "policy": {
+      "policy_number": "POL-100046",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1046",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T15:38:00Z",
+      "location": "Manchester M60",
+      "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Audi",
+      "model": "A3",
+      "year": 2019,
+      "commercial_use": true,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "windscreen"
+      ],
+      "estimated_repair_cost_gbp": 10950
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239893",
+      "created_at": "2026-03-23T16:28:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000048",
+    "enol_timestamp": "2026-03-23T16:37:00Z",
+    "policy": {
+      "policy_number": "POL-100047",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1047",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T15:35:00Z",
+      "location": "A47, Norwich",
+      "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Toyota",
+      "model": "Yaris",
+      "year": 2015,
+      "commercial_use": false,
+      "drivable": false
+    },
+    "third_party": {
+      "present": true,
+      "represented": false,
+      "insurer": "LV=",
+      "number_of_vehicles": 1,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "bonnet"
+      ],
+      "estimated_repair_cost_gbp": 11874
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239894",
+      "created_at": "2026-03-23T16:39:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000049",
+    "enol_timestamp": "2026-03-23T16:48:00Z",
+    "policy": {
+      "policy_number": "POL-100048",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1048",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T16:11:00Z",
+      "location": "Leeds ring road",
+      "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year": 2022,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": true,
+      "represented": true,
+      "insurer": "Hastings",
+      "number_of_vehicles": 1,
+      "injury_indicated": true
+    },
+    "bodily_injury": {
+      "present": true,
+      "reported_by": "third_party",
+      "details": "Whiplash symptoms reported",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "offside wing"
+      ],
+      "estimated_repair_cost_gbp": 13421
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239895",
+      "created_at": "2026-03-23T16:50:00Z"
+    }
+  },
+  {
+    "claim_id": "CLM-2026-000050",
+    "enol_timestamp": "2026-03-23T16:59:00Z",
+    "policy": {
+      "policy_number": "POL-100049",
+      "brand": "Aviva",
+      "cover_type": "Third Party, Fire & Theft"
+    },
+    "customer": {
+      "customer_id": "CUST-1049",
+      "name": "Redacted",
+      "vulnerability_flag": false
+    },
+    "incident": {
+      "loss_datetime": "2026-03-23T16:19:00Z",
+      "location": "Sheffield Parkway",
+      "circumstances_text": "Vehicle was vandalised overnight and the culprit left the scene.",
+      "police_reported": false
+    },
+    "vehicle": {
+      "make": "Renault",
+      "model": "Clio",
+      "year": 2022,
+      "commercial_use": false,
+      "drivable": true
+    },
+    "third_party": {
+      "present": false,
+      "represented": false,
+      "insurer": null,
+      "number_of_vehicles": 0,
+      "injury_indicated": false
+    },
+    "bodily_injury": {
+      "present": false,
+      "reported_by": "",
+      "details": "",
+      "medical_attention_sought": false
+    },
+    "damage": {
+      "areas": [
+        "doors"
+      ],
+      "estimated_repair_cost_gbp": 2069
+    },
+    "attachments": [
+      {
+        "type": "photo",
+        "description": "Damage evidence"
+      }
+    ],
+    "metadata": {
+      "source": "online_enol",
+      "ingestion_event_id": "evt-1239896",
+      "created_at": "2026-03-23T17:01:00Z"
+    }
+  }
+]
