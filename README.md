@@ -82,7 +82,7 @@ cd backend && uv run python -m scripts.evaluate             # accuracy vs labell
 
 ## Results in one line
 
-On 20 new texts the app's model (`gpt-4.1-mini`) gets the cause and liability both acceptable for **95%** of claims. That compares with 60% for `gpt-4.1-nano` and 25% for keyword rules. It costs about **$0.40 per 1,000 claims** and takes **1.6 s** per claim. See [docs/EVALUATION.md](docs/EVALUATION.md).
+On 20 new texts, labelled by me, the app's model (`gpt-4.1-mini`) gets the cause and liability both acceptable for **19 of 20 (95%)**. That compares with 12 of 20 (60%) for `gpt-4.1-nano` and 5 of 20 (25%) for keyword rules. It costs about **$0.40 per 1,000 claims** and takes **1.6 s** per claim. See [docs/EVALUATION.md](docs/EVALUATION.md).
 
 ## Docs
 
