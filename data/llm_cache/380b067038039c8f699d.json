@@ -1,0 +1,38 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "Which commercial vehicle claims are still open?"
+ },
+ "output": {
+  "interpretation": "Retrieve all commercial vehicle claims that are still open, meaning status is either 'new' or 'triaged'.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": null,
+   "status": [
+    "new",
+    "triaged"
+   ],
+   "cause_code": null,
+   "liability": null,
+   "uncertain": null,
+   "vulnerable": null,
+   "injury": null,
+   "represented": null,
+   "drivable": null,
+   "commercial": true,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "none",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1301,
+ "output_tokens": 137
+}

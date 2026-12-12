@@ -21,6 +21,7 @@ class Settings:
     openrouter_api_key: str = ""
     llm_cache_dir: Path = DATA_DIR / "llm_cache"
     reset_db_on_start: bool = False
+    langfuse_enabled: bool = False
 
     @classmethod
     def from_env(cls) -> "Settings":
@@ -37,4 +38,8 @@ class Settings:
             openrouter_api_key=os.getenv("OPENROUTER_API_KEY", ""),
             llm_cache_dir=Path(os.getenv("LLM_CACHE_DIR", str(DATA_DIR / "llm_cache"))),
             reset_db_on_start=os.getenv("RESET_DB_ON_START", "true").lower() == "true",
+            # The Langfuse SDK reads its keys and LANGFUSE_BASE_URL from the environment itself.
+            langfuse_enabled=bool(
+                os.getenv("LANGFUSE_PUBLIC_KEY") and os.getenv("LANGFUSE_SECRET_KEY")
+            ),
         )

@@ -8,9 +8,11 @@ A workflow, not an agent: the path is fixed, so every claim is handled the same,
 auditable way. The LLM does one job inside one node.
 """
 
+import asyncio
 import operator
 from typing import Annotated, Literal, TypedDict
 
+from langfuse import propagate_attributes
 from langgraph.graph import END, START, StateGraph
 from langgraph.graph.state import CompiledStateGraph
 
@@ -133,7 +135,13 @@ def build_graph(llm: StructuredLLM) -> CompiledStateGraph:
 
 
 async def run_triage(graph: CompiledStateGraph, claim: Claim) -> tuple[Assessment, LLMCall | None]:
-    state = await graph.ainvoke({"claim": claim, "flags": [], "trace": []})
+    async def invoke() -> dict:
+        # Langfuse: name and claim id on every span, not only the root (a no-op without keys).
+        with propagate_attributes(trace_name="triage", metadata={"claim_id": claim.claim_id}):
+            return await graph.ainvoke({"claim": claim, "flags": [], "trace": []})
+
+    # Own task = own context copy, so tracing context never leaks from one claim into the next.
+    state = await asyncio.create_task(invoke())
     call = state.get("llm_call")
     assessment = Assessment(
         claim_id=claim.claim_id,

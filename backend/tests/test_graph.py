@@ -2,6 +2,7 @@ import asyncio
 
 from app.domain.models import CauseCode, Liability, Suggestion
 from app.llm.client import FakeLLM, LiveLLM, LLMCall, ReplayLLM, cache_key
+from app.llm.tracing import TracedLLM
 from app.triage.graph import build_graph, run_triage
 from app.triage.llm import (
     PROMPT_VERSION,
@@ -142,3 +143,13 @@ def test_out_of_range_confidence_is_invalid_output(records):
     suggestion, call = asyncio.run(classify(FakeLLM(lambda v, f: bad), {"circumstances_text": "x"}))
     assert suggestion is None and call.outcome == "invalid_output"
     assert LLMOutput.model_validate(bad)  # the API schema alone would have accepted it
+
+
+def test_tracing_wrapper_changes_nothing(records, monkeypatch):
+    # No Langfuse keys: the client is a no-op, and the wrapped LLM must give the same result.
+    monkeypatch.delenv("LANGFUSE_PUBLIC_KEY", raising=False)
+    claim = plain_claim(records[9])
+    plain, _ = triage(claim)
+    traced, call = triage(claim, TracedLLM(FakeLLM(fake_classify_answer)))
+    assert traced == plain
+    assert call.outcome == "ok"

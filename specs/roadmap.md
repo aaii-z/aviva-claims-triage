@@ -36,6 +36,7 @@ Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 - [x] Cost, latency and run-to-run stability (3 live runs)
 - [x] README, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`
 - [x] Docker Compose (added after Phase 5: backend image + nginx serving the built frontend)
+- [x] Optional Langfuse tracing (added after Phase 5: one trace per claim, off without keys)
 
 ---
 

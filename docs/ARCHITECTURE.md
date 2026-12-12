@@ -141,6 +141,11 @@ React + TypeScript + Vite with plain CSS. There is no state library and no UI ki
 - **Per claim:**
   - a trace of the pipeline steps;
   - the audit trail of every action.
+- **Langfuse traces (optional, on when its keys are set):**
+  - one trace per claim, with a span per graph step and the model call inside `llm_classify`;
+  - one trace per question;
+  - code: `app/llm/tracing.py` (`TracedLLM` wraps any LLM client; LangGraph steps come from Langfuse's LangChain callback);
+  - traces include the whole claim, so real data needs a self-hosted Langfuse.
 - **On the dashboard:**
   - the number of calls and failures, the fallback share, the total cost and the mean latency;
   - the **agreement rate**: how often handlers confirm the AI. A drop is the first sign the model or the data has drifted.
@@ -170,4 +175,4 @@ React + TypeScript + Vite with plain CSS. There is no state library and no UI ki
 | Last decision wins if two handlers act at once | Claim assignment or a version check that returns 409 Conflict |
 | Docker Compose on one machine | Images in a registry, deployed to a managed platform (for example Azure Container Apps), and a CI pipeline that runs the tests and the evaluation |
 | OpenRouter | The approved provider (for example Azure OpenAI in a UK region), with a data agreement |
-| Cost and latency in a table | OpenTelemetry or Langfuse traces, plus alerts on failure rate and agreement rate |
+| Cost and latency in a table, optional Langfuse traces | Self-hosted Langfuse inside the company network, plus alerts on failure rate and agreement rate |

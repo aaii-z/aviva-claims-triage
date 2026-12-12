@@ -54,6 +54,10 @@ Open http://localhost:5173, type your name in the header and press **Start feed*
 
 The model is set by `LLM_MODEL` (default `openai/gpt-4.1-mini`; see the evaluation for why).
 
+### Tracing with Langfuse (optional)
+
+Set `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` and `LANGFUSE_BASE_URL` in `.env` (Langfuse Cloud or a [self-hosted](https://langfuse.com/self-hosting) server). Each claim then appears as one trace: a span per graph step, with the model call (prompt, output, tokens, cost) inside `llm_classify`. Questions appear as their own traces. It works in every LLM mode. With no keys, tracing is off.
+
 ## Check it
 
 ```bash
@@ -97,7 +101,7 @@ backend/
     db/          repository (the only SQL), query builder, migrations
     triage/      rules, LLM step, checks, priority, LangGraph graph
     questions/   QuerySpec schema and prompt
-    llm/         one client: live / replay / fake, cost + latency logging
+    llm/         one client: live / replay / fake, cost + latency logging, optional Langfuse tracing
     feed/        claim source interface + replay simulator
     realtime/    WebSocket hub
     domain/      Pydantic models
@@ -114,6 +118,7 @@ docs/  specs/
 - **Two handlers deciding the same claim at once:** the last one wins. Both decisions stay in the history.
 - **One process.** An in-memory queue, triage inline, SQLite.
 - **In Docker, `live` mode's new replies stay inside the container** and are lost when it is removed.
+- **Langfuse traces include the whole claim** (location, policy number). Fine for this synthetic data; with real claims, use a self-hosted Langfuse inside the company network.
 - **The database resets on every start** (`RESET_DB_ON_START=true`), because the feed replays from the first claim.
 - **The labelled sets are small** (10 + 20 distinct texts) and labelled by one person.
 

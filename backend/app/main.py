@@ -7,6 +7,8 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI
+from langfuse import get_client
+from langfuse.langchain import CallbackHandler
 
 from app.api import claims, feed, questions, workload, ws
 from app.config import Settings
@@ -14,6 +16,7 @@ from app.db.connection import connect
 from app.db.repository import ClaimRepository
 from app.feed.source import ReplaySimulator
 from app.llm.client import FakeLLM, LiveLLM, ReplayLLM, StructuredLLM
+from app.llm.tracing import TracedLLM
 from app.realtime.hub import ConnectionHub
 from app.services.decisions import DecisionService
 from app.services.ingest import IngestService, consume, pump
@@ -48,7 +51,13 @@ def create_app(settings: Settings | None = None, llm: StructuredLLM | None = Non
         records = json.loads(Path(settings.claims_file).read_text())
         simulator = ReplaySimulator(records, speed=settings.feed_speed)
         llm_client = llm or build_llm(settings)
+        if settings.langfuse_enabled:
+            llm_client = TracedLLM(llm_client)
         graph = build_graph(llm_client)
+        if settings.langfuse_enabled:
+            handler = CallbackHandler()
+            handler.run_inline = True  # so the model call nests inside its graph node
+            graph = graph.with_config(callbacks=[handler], run_name="triage")
         ingest = IngestService(repo, hub, TriageService(repo, hub, graph))
         queue: asyncio.Queue[dict] = asyncio.Queue()
         tasks = [
@@ -65,6 +74,8 @@ def create_app(settings: Settings | None = None, llm: StructuredLLM | None = Non
         with contextlib.suppress(asyncio.CancelledError):
             await asyncio.gather(*tasks)
         conn.close()
+        if settings.langfuse_enabled:
+            get_client().shutdown()  # send the last traces before exit
 
     app = FastAPI(title="ENOL Liability Triage", lifespan=lifespan)
     app.include_router(claims.router)
