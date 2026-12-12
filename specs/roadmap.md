@@ -1,64 +1,42 @@
 # Roadmap
 
-Each phase is a small, shippable slice: its own branch, a spec folder (`specs/YYYY-MM-DD-<name>/` with `requirements.md`, `plan.md`, `validation.md`), tests, then merge.
+Five phases. Each phase gets its own branch and one short spec (`specs/YYYY-MM-DD-<name>/spec.md`: scope, decisions, done-when), then code and tests, then merge.
 
 Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 
 ---
 
-## Phase 1: Backend skeleton and data
-- [ ] FastAPI app, `uv` project, ruff, pytest
-- [ ] Pydantic `Claim` model matching `enol_claims.json`
-- [ ] SQLite schema and migrations: `claims`, `assessments`, `decisions`, `audit_events`, `llm_calls`
-- [ ] Repository class; `GET /api/claims`, `GET /api/claims/{id}`, `GET /api/health`
+## Phase 1: Backend core
+- [x] FastAPI app, `uv` project, ruff, pytest
+- [x] Pydantic `Claim` model; SQLite schema: `claims`, `assessments`, `decisions`, `audit_events`, `llm_calls`
+- [x] Repository (the only place with SQL); `GET /api/claims`, `GET /api/claims/{id}`, `GET /api/health`
+- [x] `ClaimSource` interface + replay simulator (play, pause, speed); `asyncio.Queue` event bus
+- [x] `/ws` WebSocket hub pushing `claim.received` events (`claim.updated` arrives with triage in Phase 2)
 
-## Phase 2: Live feed and WebSocket
-- [ ] `ClaimSource` interface; `ReplaySimulator` (play, pause, speed)
-- [ ] Event bus; ingest worker stores claims and publishes events
-- [ ] `/ws` WebSocket hub; `claim.received`, `claim.updated` events
-- [ ] Simulator controls: `POST /api/feed/{play|pause|speed}`
+## Phase 2: Triage (rules + LLM)
+- [ ] Priority scorer: weights in config, score, band P1–P4, reasons; vulnerable customer is always P1
+- [ ] Data checks: text vs damage area, vehicle count, missing cost, no photos
+- [ ] Rules-only cause-code baseline (keywords), used for fallback and evaluation
+- [ ] LangGraph pipeline: validate → rules → classify (LLM) → [fallback] → cross-check → score
+- [ ] Structured LLM output (cause code, liability, confidence, evidence); `live` / `replay` / `fake` modes; every call logged
 
-## Phase 3: Rule-based priority and checks
-- [ ] Priority scorer: weights in a config file, score, band (P1–P4), reasons
-- [ ] Floor rule: vulnerable customer is always P1
-- [ ] Data-quality checks: text vs damage area, vehicle count, missing cost, no attachments
-- [ ] Rules-only cause-code baseline (keywords), used for evaluation and fallback
+## Phase 3: Handler actions and questions
+- [ ] Confirm or override a suggestion (override needs a reason); status new → triaged → decided
+- [ ] Append-only audit trail per claim
+- [ ] Question box: LLM fills a typed `QuerySpec`, code runs parameterised SQL; never LLM-written SQL
+- [ ] Workload endpoint: counts by status and band, claims per hour
 
-## Phase 4: LLM triage pipeline (LangGraph)
-- [ ] Graph: validate → rules → classify (LLM) → [fallback] → cross-check → score
-- [ ] Structured output: cause code, liability, confidence, evidence quotes
-- [ ] `live` / `replay` / `fake` LLM modes; every call logged to `llm_calls` (model, tokens, cost, latency, outcome)
+## Phase 4: Dashboard (React)
+- [ ] Live priority queue over WebSocket
+- [ ] Claim detail: indicators, priority reasons, suggestion with evidence, flags, audit timeline
+- [ ] Decision form, workload panel, question box, feed controls
 
-## Phase 5: Handler decisions and audit
-- [ ] `POST /api/claims/{id}/decision`: confirm or override; override needs a reason
-- [ ] Append-only `audit_events` for every step; `GET /api/claims/{id}/audit`
-- [ ] Status flow: new → triaged → decided
-
-## Phase 6: Dashboard (React)
-- [ ] Live, priority-ordered queue (WebSocket)
-- [ ] Claim detail: indicators, priority reasons, suggestion with evidence, flags
-- [ ] Decision form; audit timeline
-- [ ] Workload panel: counts by status and band, claims per hour; feed controls
-
-## Phase 7: Question box
-- [ ] LLM fills a typed `QuerySpec` (filters, group-by, metric); never writes SQL
-- [ ] Parameterised SQL built from the spec; answer + matching claims + the spec shown
-- [ ] Unsupported or unsafe questions are refused clearly
-
-## Phase 8: Evaluation and observability
-- [ ] Hand-labelled set for all 50 claims
-- [ ] Report: accuracy, macro F1, confusion matrix; rules baseline vs LLM (vs a second model)
-- [ ] Cost and latency per claim; LLM stats panel in the dashboard
-
-## Phase 9: Packaging and docs
-- [ ] Docker Compose; one-command run
-- [ ] README, ARCHITECTURE, API, EVALUATION, LIMITATIONS docs
-- [ ] CI workflow (lint, types, tests)
-
-## Phase 10: Presentation
-- [ ] Short deck: approach, architecture, AI and rules, evaluation, risks and limits
-- [ ] Demo script and backup recording
+## Phase 5: Evaluation and delivery
+- [ ] Hand-labelled set for all 50 claims; accuracy, macro F1, confusion matrix; rules baseline vs LLM
+- [ ] Cost and latency per claim
+- [ ] README, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`
+- [ ] Docker Compose (if time)
 
 ---
 
-Later (not planned): authentication and roles, Postgres, Kafka, handler assignment, LLM-as-judge for explanations, feedback loop from overrides into the labelled set.
+Later (not planned): authentication and roles, Postgres, Kafka, second-model comparison, LLM-as-judge, feeding overrides back into the labelled set.
