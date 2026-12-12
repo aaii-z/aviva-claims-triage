@@ -1,0 +1,462 @@
+[
+ {
+  "id": "CLM-2026-000001",
+  "text": "I was stationary in traffic when a car struck my rear bumper.",
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "We were hit from behind while stopped."
+ },
+ {
+  "id": "CLM-2026-000002",
+  "text": "While turning right at a junction, another vehicle emerged and we collided.",
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Both moving at a junction; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000003",
+  "text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver changed lanes into a vehicle already there."
+ },
+ {
+  "id": "CLM-2026-000004",
+  "text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Side contact, no one clearly to blame."
+ },
+ {
+  "id": "CLM-2026-000005",
+  "text": "My car was parked legally when it was hit by an unknown vehicle.",
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "MALICIOUS_HIT_AND_RUN"
+  ],
+  "why": "Parked car hit; unknown driver also fits hit-and-run."
+ },
+ {
+  "id": "CLM-2026-000006",
+  "text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver reversed into traffic."
+ },
+ {
+  "id": "CLM-2026-000007",
+  "text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, weather."
+ },
+ {
+  "id": "CLM-2026-000008",
+  "text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "also_ok": [
+   "REAR_END"
+  ],
+  "why": "Three or more cars; our position in the chain is unknown."
+ },
+ {
+  "id": "CLM-2026-000009",
+  "text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Vulnerable road user; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000010",
+  "text": "Vehicle was vandalised overnight and the culprit left the scene.",
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Deliberate damage, culprit unknown."
+ },
+ {
+  "id": "CLM-2026-000011",
+  "text": "I was stationary in traffic when a car struck my rear bumper.",
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "We were hit from behind while stopped."
+ },
+ {
+  "id": "CLM-2026-000012",
+  "text": "While turning right at a junction, another vehicle emerged and we collided.",
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Both moving at a junction; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000013",
+  "text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver changed lanes into a vehicle already there."
+ },
+ {
+  "id": "CLM-2026-000014",
+  "text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Side contact, no one clearly to blame."
+ },
+ {
+  "id": "CLM-2026-000015",
+  "text": "My car was parked legally when it was hit by an unknown vehicle.",
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "MALICIOUS_HIT_AND_RUN"
+  ],
+  "why": "Parked car hit; unknown driver also fits hit-and-run."
+ },
+ {
+  "id": "CLM-2026-000016",
+  "text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver reversed into traffic."
+ },
+ {
+  "id": "CLM-2026-000017",
+  "text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, weather."
+ },
+ {
+  "id": "CLM-2026-000018",
+  "text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "also_ok": [
+   "REAR_END"
+  ],
+  "why": "Three or more cars; our position in the chain is unknown."
+ },
+ {
+  "id": "CLM-2026-000019",
+  "text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Vulnerable road user; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000020",
+  "text": "Vehicle was vandalised overnight and the culprit left the scene.",
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Deliberate damage, culprit unknown."
+ },
+ {
+  "id": "CLM-2026-000021",
+  "text": "I was stationary in traffic when a car struck my rear bumper.",
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "We were hit from behind while stopped."
+ },
+ {
+  "id": "CLM-2026-000022",
+  "text": "While turning right at a junction, another vehicle emerged and we collided.",
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Both moving at a junction; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000023",
+  "text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver changed lanes into a vehicle already there."
+ },
+ {
+  "id": "CLM-2026-000024",
+  "text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Side contact, no one clearly to blame."
+ },
+ {
+  "id": "CLM-2026-000025",
+  "text": "My car was parked legally when it was hit by an unknown vehicle.",
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "MALICIOUS_HIT_AND_RUN"
+  ],
+  "why": "Parked car hit; unknown driver also fits hit-and-run."
+ },
+ {
+  "id": "CLM-2026-000026",
+  "text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver reversed into traffic."
+ },
+ {
+  "id": "CLM-2026-000027",
+  "text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, weather."
+ },
+ {
+  "id": "CLM-2026-000028",
+  "text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "also_ok": [
+   "REAR_END"
+  ],
+  "why": "Three or more cars; our position in the chain is unknown."
+ },
+ {
+  "id": "CLM-2026-000029",
+  "text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Vulnerable road user; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000030",
+  "text": "Vehicle was vandalised overnight and the culprit left the scene.",
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Deliberate damage, culprit unknown."
+ },
+ {
+  "id": "CLM-2026-000031",
+  "text": "I was stationary in traffic when a car struck my rear bumper.",
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "We were hit from behind while stopped."
+ },
+ {
+  "id": "CLM-2026-000032",
+  "text": "While turning right at a junction, another vehicle emerged and we collided.",
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Both moving at a junction; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000033",
+  "text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver changed lanes into a vehicle already there."
+ },
+ {
+  "id": "CLM-2026-000034",
+  "text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Side contact, no one clearly to blame."
+ },
+ {
+  "id": "CLM-2026-000035",
+  "text": "My car was parked legally when it was hit by an unknown vehicle.",
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "MALICIOUS_HIT_AND_RUN"
+  ],
+  "why": "Parked car hit; unknown driver also fits hit-and-run."
+ },
+ {
+  "id": "CLM-2026-000036",
+  "text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver reversed into traffic."
+ },
+ {
+  "id": "CLM-2026-000037",
+  "text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, weather."
+ },
+ {
+  "id": "CLM-2026-000038",
+  "text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "also_ok": [
+   "REAR_END"
+  ],
+  "why": "Three or more cars; our position in the chain is unknown."
+ },
+ {
+  "id": "CLM-2026-000039",
+  "text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Vulnerable road user; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000040",
+  "text": "Vehicle was vandalised overnight and the culprit left the scene.",
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Deliberate damage, culprit unknown."
+ },
+ {
+  "id": "CLM-2026-000041",
+  "text": "I was stationary in traffic when a car struck my rear bumper.",
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "We were hit from behind while stopped."
+ },
+ {
+  "id": "CLM-2026-000042",
+  "text": "While turning right at a junction, another vehicle emerged and we collided.",
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Both moving at a junction; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000043",
+  "text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver changed lanes into a vehicle already there."
+ },
+ {
+  "id": "CLM-2026-000044",
+  "text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Side contact, no one clearly to blame."
+ },
+ {
+  "id": "CLM-2026-000045",
+  "text": "My car was parked legally when it was hit by an unknown vehicle.",
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "MALICIOUS_HIT_AND_RUN"
+  ],
+  "why": "Parked car hit; unknown driver also fits hit-and-run."
+ },
+ {
+  "id": "CLM-2026-000046",
+  "text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SPLIT"
+  ],
+  "why": "Our driver reversed into traffic."
+ },
+ {
+  "id": "CLM-2026-000047",
+  "text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, weather."
+ },
+ {
+  "id": "CLM-2026-000048",
+  "text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "also_ok": [
+   "REAR_END"
+  ],
+  "why": "Three or more cars; our position in the chain is unknown."
+ },
+ {
+  "id": "CLM-2026-000049",
+  "text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Vulnerable road user; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "CLM-2026-000050",
+  "text": "Vehicle was vandalised overnight and the culprit left the scene.",
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Deliberate damage, culprit unknown."
+ }
+]

@@ -18,8 +18,8 @@
    "I was stationary in traffic",
    "a car struck my rear bumper"
   ],
-  "rationale": "The claimant was stationary when the rear bumper was hit, indicating a rear-end collision. The third party caused the impact, so it is non-fault for our policyholder."
+  "rationale": "The claimant was stationary when the rear bumper was hit, indicating a rear-end collision caused by another vehicle. The third-party vehicle is likely responsible."
  },
  "input_tokens": 690,
- "output_tokens": 78
+ "output_tokens": 72
 }

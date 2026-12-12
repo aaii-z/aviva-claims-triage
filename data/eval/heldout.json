@@ -1,0 +1,278 @@
+[
+ {
+  "id": "HO-01",
+  "text": "Someone went into the back of me while I was queuing at the lights.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Hit from behind while stopped."
+ },
+ {
+  "id": "HO-02",
+  "text": "I was sat at the traffic lights when the van behind rolled into me.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Hit from behind; no keyword like 'rear'."
+ },
+ {
+  "id": "HO-03",
+  "text": "I didn't stop in time and hit the car in front when it braked suddenly.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "REAR_END",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "We struck the car ahead."
+ },
+ {
+  "id": "HO-04",
+  "text": "Pulling out of a side road, I didn't see a van coming from the right and we collided.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "We emerged without seeing the van."
+ },
+ {
+  "id": "HO-05",
+  "text": "A car ran a red light and hit me as I crossed the crossroads on green.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Other driver ran a red light."
+ },
+ {
+  "id": "HO-06",
+  "text": "I moved into the middle lane to pass a lorry and touched a car that was already there.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "also_ok": [
+   "SIDE_SWIPE"
+  ],
+  "why": "We moved into an occupied lane."
+ },
+ {
+  "id": "HO-07",
+  "text": "A car overtook me and cut back in too early, catching my front corner.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "SIDE_SWIPE"
+  ],
+  "why": "The overtaking car cut in."
+ },
+ {
+  "id": "HO-08",
+  "text": "Our wing mirrors touched as we squeezed past each other on a country lane.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Side contact, no one clearly to blame."
+ },
+ {
+  "id": "HO-09",
+  "text": "I came back to the supermarket car park to find a dent in my door and no note.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "MALICIOUS_HIT_AND_RUN"
+  ],
+  "why": "Parked car hit by unknown driver."
+ },
+ {
+  "id": "HO-10",
+  "text": "A delivery van reversing into the loading bay hit my car while it was parked.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "REVERSING"
+  ],
+  "why": "Our car was parked; the other car reversed."
+ },
+ {
+  "id": "HO-11",
+  "text": "I was backing into a parking space and tapped a bollard.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Our driver reversed into an object."
+ },
+ {
+  "id": "HO-12",
+  "text": "The car aquaplaned in heavy rain and ended up in a ditch.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, weather."
+ },
+ {
+  "id": "HO-13",
+  "text": "I took the bend too fast and slid into a wall.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "Single vehicle, speed."
+ },
+ {
+  "id": "HO-14",
+  "text": "I lost grip on black ice and slid into a parked car.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "We lost control; the parked car is the victim."
+ },
+ {
+  "id": "HO-15",
+  "text": "Four cars were involved in a chain collision in fog; I was the second car.",
+  "damage_areas": [
+   "front bumper",
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 3,
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "also_ok": [],
+  "why": "Chain collision, mixed blame."
+ },
+ {
+  "id": "HO-16",
+  "text": "The car behind didn't notice the queue had stopped and pushed me into the car in front.",
+  "damage_areas": [
+   "rear bumper",
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 2,
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "REAR_END"
+  ],
+  "why": "We were pushed by the car behind."
+ },
+ {
+  "id": "HO-17",
+  "text": "A pedestrian stepped out from between parked cars and I clipped them.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 0,
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "also_ok": [
+   "FAULT"
+  ],
+  "why": "Vulnerable road user; brief says FAULT or SPLIT."
+ },
+ {
+  "id": "HO-18",
+  "text": "I opened my car door and a cyclist rode into it.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 0,
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "FAULT",
+  "also_ok": [],
+  "why": "We opened a door into a cyclist."
+ },
+ {
+  "id": "HO-19",
+  "text": "Someone keyed the whole side of my car overnight.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [],
+  "why": "Deliberate damage."
+ },
+ {
+  "id": "HO-20",
+  "text": "A car hit me at the roundabout and drove off without stopping.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "also_ok": [
+   "JUNCTION_TURNING"
+  ],
+  "why": "Hit-and-run; happened at a roundabout."
+ }
+]

@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I took the bend too fast and slid into a wall.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "I took the bend too fast and slid into a wall"
+  ],
+  "rationale": "The driver admits to losing control by taking the bend too fast and sliding into a wall, indicating fault. No third party was involved, so liability lies with our driver."
+ },
+ "input_tokens": 687,
+ "output_tokens": 74
+}

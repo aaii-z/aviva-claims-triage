@@ -19,8 +19,8 @@
    "another vehicle emerged",
    "we collided"
   ],
-  "rationale": "The collision occurred at a junction while turning right, involving another vehicle emerging, which suggests shared responsibility. Without further details, a split liability is appropriate."
+  "rationale": "The collision occurred at a junction while turning right, involving another vehicle emerging, which suggests shared responsibility. The presence of rear bumper damage is less consistent but does not clearly assign full fault."
  },
  "input_tokens": 689,
- "output_tokens": 76
+ "output_tokens": 83
 }

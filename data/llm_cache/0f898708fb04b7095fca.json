@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I moved into the middle lane to pass a lorry and touched a car that was already there.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "moved into the middle lane to pass a lorry",
+   "touched a car that was already there"
+  ],
+  "rationale": "The policyholder moved into a lane already occupied by another vehicle, causing contact. This typically results in fault for the lane-changing driver."
+ },
+ "input_tokens": 697,
+ "output_tokens": 80
+}

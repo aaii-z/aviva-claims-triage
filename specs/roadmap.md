@@ -32,10 +32,10 @@ Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 - [x] Decision form, workload panel, question box, feed controls
 
 ## Phase 5: Evaluation and delivery
-- [ ] Hand-labelled set for all 50 claims; accuracy, macro F1, confusion matrix; rules baseline vs LLM
-- [ ] Cost and latency per claim
-- [ ] README, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`
-- [ ] Docker Compose (if time)
+- [x] Hand-labelled sets (50 sample claims + 20 held-out texts); accuracy, macro F1, mistakes list; rules baseline vs nano vs mini
+- [x] Cost, latency and run-to-run stability (3 live runs)
+- [x] README, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`
+- [ ] Docker Compose (skipped: two commands run it; listed as a production step)
 
 ---
 

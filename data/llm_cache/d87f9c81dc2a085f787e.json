@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I lost grip on black ice and slid into a parked car.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "lost grip on black ice",
+   "slid into a parked car"
+  ],
+  "rationale": "The policyholder lost control due to black ice and collided with a parked vehicle, indicating fault. The damage to the front bumper supports this scenario."
+ },
+ "input_tokens": 688,
+ "output_tokens": 70
+}

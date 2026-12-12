@@ -19,8 +19,8 @@
    "another vehicle in my blind spot",
    "made contact"
   ],
-  "rationale": "The claimant was changing lanes when contact occurred with a vehicle in their blind spot. The presence of multiple third-party vehicles and the nature of the incident suggest a split liability."
+  "rationale": "The claimant was changing lanes when contact occurred with a vehicle in their blind spot. The presence of third-party vehicles and the nature of the incident suggest a split liability."
  },
  "input_tokens": 689,
- "output_tokens": 81
+ "output_tokens": 80
 }

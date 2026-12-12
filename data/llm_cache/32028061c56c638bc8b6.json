@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I lost grip on black ice and slid into a parked car.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "lost grip on black ice",
+   "slid into a parked car"
+  ],
+  "rationale": "The customer lost control due to black ice and collided with a parked vehicle, which is typically non-fault for the parked vehicle."
+ },
+ "input_tokens": 688,
+ "output_tokens": 72
+}

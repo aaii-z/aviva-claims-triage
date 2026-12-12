@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A pedestrian stepped out from between parked cars and I clipped them.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "pedestrian stepped out from between parked cars",
+   "clipped them"
+  ],
+  "rationale": "The pedestrian emerged suddenly from between parked cars, leading to the collision. The driver was at fault for not avoiding the pedestrian."
+ },
+ "input_tokens": 688,
+ "output_tokens": 71
+}

@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Someone keyed the whole side of my car overnight.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "keyed the whole side of my car overnight",
+   "third_party_present: false",
+   "third_party_vehicles: 0"
+  ],
+  "rationale": "The damage was caused deliberately by an unknown third party with no other vehicles or parties present, indicating a malicious hit and run scenario. Our policyholder is not at fault as they were not involved in the incident."
+ },
+ "input_tokens": 684,
+ "output_tokens": 101
+}

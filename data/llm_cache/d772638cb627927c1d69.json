@@ -19,8 +19,8 @@
    "Vehicle was vandalised overnight",
    "culprit left the scene"
   ],
-  "rationale": "The vehicle was vandalised with no third party present and the culprit left the scene, indicating malicious damage by an unknown party. Therefore, liability is non-fault for our policyholder under malicious hit and run."
+  "rationale": "The damage was caused deliberately by an unknown third party who left the scene, indicating a malicious hit and run. Our policyholder is not at fault as they were not involved in the incident."
  },
  "input_tokens": 692,
- "output_tokens": 89
+ "output_tokens": 85
 }

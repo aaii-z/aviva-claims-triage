@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A delivery van reversing into the loading bay hit my car while it was parked.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REVERSING",
+  "liability": "NON_FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "delivery van reversing into the loading bay",
+   "hit my car while it was parked"
+  ],
+  "rationale": "The delivery van was reversing and struck the parked car, indicating the reversing vehicle is at fault. Our policyholder's vehicle was stationary and hit, so liability is non-fault for our driver."
+ },
+ "input_tokens": 691,
+ "output_tokens": 85
+}

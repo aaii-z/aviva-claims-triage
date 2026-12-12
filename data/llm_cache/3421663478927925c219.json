@@ -18,8 +18,8 @@
    "My car was parked legally",
    "hit by an unknown vehicle"
   ],
-  "rationale": "The vehicle was parked legally and was hit by an unknown vehicle, indicating the other party is likely at fault. The absence of third-party vehicles supports this conclusion."
+  "rationale": "The vehicle was parked legally and was hit by an unknown vehicle, indicating the other party is likely at fault. The absence of third-party vehicles suggests no fault on the policyholder's part."
  },
  "input_tokens": 689,
- "output_tokens": 77
+ "output_tokens": 83
 }

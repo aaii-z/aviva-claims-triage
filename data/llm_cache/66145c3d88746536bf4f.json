@@ -15,12 +15,12 @@
   "liability": "SPLIT",
   "confidence": 0.8,
   "evidence": [
-   "Traffic came to a sudden stop",
+   "Traffic came to a sudden stop causing a multi-car shunt on the motorway",
    "multi-car shunt",
    "motorway"
   ],
-  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, indicating a multi-vehicle cause. Liability is split due to the complexity and involvement of several parties."
+  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, making liability shared or unclear. The sudden stop suggests contributory factors from several drivers."
  },
  "input_tokens": 691,
- "output_tokens": 80
+ "output_tokens": 86
 }

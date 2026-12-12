@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "The car aquaplaned in heavy rain and ended up in a ditch.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "car aquaplaned in heavy rain",
+   "ended up in a ditch"
+  ],
+  "rationale": "The circumstances indicate the driver lost control due to weather conditions, leading to the vehicle leaving the road. The driver is responsible for maintaining control."
+ },
+ "input_tokens": 691,
+ "output_tokens": 71
+}

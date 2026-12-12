@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I opened my car door and a cyclist rode into it.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "I opened my car door and a cyclist rode into it."
+  ],
+  "rationale": "The incident involved a cyclist colliding with the car door opened by our driver, indicating fault on our part for opening the door into the cyclist. This matches the PEDESTRIAN_CYCLIST cause code with high confidence."
+ },
+ "input_tokens": 686,
+ "output_tokens": 91
+}

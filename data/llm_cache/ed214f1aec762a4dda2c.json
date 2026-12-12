@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A pedestrian stepped out from between parked cars and I clipped them.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "A pedestrian stepped out from between parked cars",
+   "I clipped them"
+  ],
+  "rationale": "The policyholder admits to clipping a pedestrian who stepped out unexpectedly, indicating fault on their part. No other vehicles were involved, supporting a clear liability assignment."
+ },
+ "input_tokens": 688,
+ "output_tokens": 77
+}

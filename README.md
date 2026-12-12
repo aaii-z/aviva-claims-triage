@@ -1,0 +1,104 @@
+# ENOL Liability Triage
+
+A live triage dashboard for motor liability handlers. New online claims (ENOL) arrive on a feed. Each one gets:
+- a **priority** from transparent rules, with its reasons;
+- an **AI-suggested cause code and liability**, with the evidence quoted from the claim;
+- **flags** where the data or the suggestion looks doubtful.
+
+The handler confirms or overrides the suggestion, and every step is audited. A question box answers plain-English questions about the claims without ever letting the LLM write SQL.
+
+![Dashboard with an uncertain claim open](docs/screenshots/dashboard-uncertain-claim.png)
+
+## Run it
+
+You need **Python 3.13+** with [uv](https://docs.astral.sh/uv/), and **Node 22+** with npm.
+
+```bash
+cp .env.example .env          # replay mode by default: no API key or internet needed
+
+# terminal 1: backend on http://localhost:8000 (API docs at /docs)
+cd backend
+uv sync
+uv run uvicorn app.main:app
+
+# terminal 2: frontend on http://localhost:5173
+cd frontend
+npm install
+npm run dev
+```
+
+Open http://localhost:5173, type your name in the header and press **Start feed**. Claims appear, get triaged and re-order live. Use the speed menu to replay the whole day in about a minute.
+
+### LLM modes (`LLM_MODE` in `.env`)
+
+| Mode | What it does |
+|---|---|
+| `replay` (default) | Uses the saved model replies in `data/llm_cache/`. Offline, free, the same every time. Saved: the 50 sample claims and 10 questions, including the three example buttons. Any other question needs `live` mode; in replay it gets "could not interpret". |
+| `live` | Calls the model through OpenRouter and saves each reply. Needs `OPENROUTER_API_KEY`. |
+| `fake` | A deterministic stub, used by the tests |
+
+The model is set by `LLM_MODEL` (default `openai/gpt-4.1-mini`; see the evaluation for why).
+
+## Check it
+
+```bash
+cd backend && uv run ruff check . && uv run pytest          # 85 tests
+cd frontend && npm run typecheck && npm run lint && npm test && npm run build
+cd backend && uv run python -m scripts.evaluate             # accuracy vs labelled sets, offline
+```
+
+## What is in it
+
+| Brief | Where |
+|---|---|
+| 1. Prioritised backlog | Live queue: P1 to P4, then score, then oldest |
+| 2. Claim details and indicators | Detail panel: facts, indicator chips, flags |
+| 3. Suggested liability and cause code | LangGraph pipeline: keyword rules + LLM + cross-checks, with a rules fallback |
+| 4. Priority and reasons | Points table in `backend/app/triage/priority.py`; every claim lists its reasons |
+| 5. Update and confirm decisions | Decision form. An override needs a reason. History is kept. |
+| 6. Workload overview | Counts by band and status, claims per hour, agreement rate, AI cost and failures |
+| 7. Free-text questions | The LLM fills a typed query spec; our code runs parameterised SQL and writes the answer |
+| Real-time | WebSocket push (`claim.received`, `claim.updated`), reconnect with reload |
+| Audit | Append-only `audit_events` table (database triggers block edits) |
+
+## Results in one line
+
+On 20 new texts the app's model (`gpt-4.1-mini`) gets the cause and liability both acceptable for **95%** of claims. That compares with 60% for `gpt-4.1-nano` and 25% for keyword rules. It costs about **$0.40 per 1,000 claims** and takes **1.6 s** per claim. See [docs/EVALUATION.md](docs/EVALUATION.md).
+
+## Docs
+
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): layers, the life of a claim, data model, safety, pilot vs production
+- [docs/EVALUATION.md](docs/EVALUATION.md): method, results, limits, next steps
+- [docs/problem-statement.md](docs/problem-statement.md): the brief
+- [specs/](specs/): how it was built. I used spec-driven development with Claude Code. Each phase has a short spec (scope, decisions, done-when) written before the code; see `roadmap.md`.
+
+## Layout
+
+```
+backend/
+  app/
+    api/         HTTP + WebSocket routes (no logic, no SQL)
+    services/    ingest, triage, decisions, questions
+    db/          repository (the only SQL), query builder, migrations
+    triage/      rules, LLM step, checks, priority, LangGraph graph
+    questions/   QuerySpec schema and prompt
+    llm/         one client: live / replay / fake, cost + latency logging
+    feed/        claim source interface + replay simulator
+    realtime/    WebSocket hub
+    domain/      Pydantic models
+  scripts/       triage_all.py, evaluate.py
+  tests/
+frontend/src/    React + TypeScript: hooks.ts (live data), queue.ts, components/
+data/            sample claims, labelled eval sets, saved LLM replies
+docs/  specs/
+```
+
+## Known limits (pilot)
+
+- **No sign-in.** The handler's name is typed in the header.
+- **Two handlers deciding the same claim at once:** the last one wins. Both decisions stay in the history.
+- **One process.** An in-memory queue, triage inline, SQLite.
+- **The database resets on every start** (`RESET_DB_ON_START=true`), because the feed replays from the first claim.
+- **The labelled sets are small** (10 + 20 distinct texts) and labelled by one person.
+
+The production path for each of these is in [ARCHITECTURE.md](docs/ARCHITECTURE.md#pilot-vs-production).

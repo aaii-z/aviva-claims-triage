@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I came back to the supermarket car park to find a dent in my door and no note.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "dent in my door",
+   "no note"
+  ],
+  "rationale": "The vehicle was parked and stationary with no third party involved or note left, indicating it was likely hit by an unknown third party or during a collision while parked. The damage suggests a hit while stationary, and no fault can be assigned to the policyholder."
+ },
+ "input_tokens": 693,
+ "output_tokens": 92
+}

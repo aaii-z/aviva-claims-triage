@@ -20,8 +20,8 @@
    "another vehicle in my blind spot",
    "made contact"
   ],
-  "rationale": "The customer was changing lanes when contact occurred, indicating a lane change or overtaking situation. The presence of multiple third-party vehicles suggests a complex scenario, often resulting in shared liability."
+  "rationale": "The claim involves a lane change where contact was made, indicating a possible fault on the part of the driver changing lanes. The presence of multiple third-party vehicles suggests a complex situation, but the primary cause appears to be the lane change."
  },
  "input_tokens": 694,
- "output_tokens": 83
+ "output_tokens": 94
 }

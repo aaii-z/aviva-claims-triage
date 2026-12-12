@@ -18,8 +18,8 @@
    "Cyclist entered the carriageway unexpectedly",
    "minor contact occurred"
   ],
-  "rationale": "The cyclist unexpectedly entered the carriageway causing minor contact, indicating our driver likely did not anticipate the cyclist and is at fault."
+  "rationale": "The cyclist unexpectedly entered the carriageway causing minor contact, indicating our driver likely did not anticipate the cyclist and is at fault. The presence of a cyclist involved supports the PEDESTRIAN_CYCLIST cause code."
  },
  "input_tokens": 688,
- "output_tokens": 70
+ "output_tokens": 89
 }

@@ -18,8 +18,8 @@
    "While reversing out of a driveway",
    "contact occurred with a passing vehicle"
   ],
-  "rationale": "The incident occurred during reversing, which is often a fault for the reversing driver, but the presence of third-party vehicles and lack of police report suggest some uncertainty, leading to a split liability."
+  "rationale": "The incident occurred during reversing, which is often a fault for the reversing vehicle. The presence of third-party vehicles suggests a shared or unclear liability."
  },
  "input_tokens": 691,
- "output_tokens": 82
+ "output_tokens": 73
 }

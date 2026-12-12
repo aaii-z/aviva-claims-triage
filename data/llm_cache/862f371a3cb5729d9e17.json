@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "The car behind didn't notice the queue had stopped and pushed me into the car in front.",
+  "damage_areas": [
+   "rear bumper",
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 2,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "The car behind didn't notice the queue had stopped",
+   "pushed me into the car in front"
+  ],
+  "rationale": "The policyholder was pushed from behind into the car in front, indicating the driver behind caused the collision. This matches a rear-end scenario where our driver is not at fault."
+ },
+ "input_tokens": 698,
+ "output_tokens": 84
+}

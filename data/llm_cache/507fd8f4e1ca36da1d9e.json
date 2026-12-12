@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A car overtook me and cut back in too early, catching my front corner.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "A car overtook me and cut back in too early",
+   "catching my front corner"
+  ],
+  "rationale": "The third party overtook and cut in too early, causing contact with our policyholder's front corner, indicating our driver was struck during the other vehicle's lane change. This supports a fault position against the other driver under lane change overtaking."
+ },
+ "input_tokens": 692,
+ "output_tokens": 99
+}

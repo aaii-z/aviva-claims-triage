@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A car ran a red light and hit me as I crossed the crossroads on green.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "NON_FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "ran a red light",
+   "hit me as I crossed the crossroads on green"
+  ],
+  "rationale": "The other driver ran a red light and collided with our policyholder who had the green light while crossing the crossroads, indicating the other party is at fault."
+ },
+ "input_tokens": 694,
+ "output_tokens": 78
+}

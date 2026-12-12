@@ -18,8 +18,8 @@
    "stationary in traffic",
    "car struck my rear bumper"
   ],
-  "rationale": "The policyholder was stationary and was struck from behind, indicating the other driver caused the collision. Rear-end collisions typically assign non-fault to the struck vehicle."
+  "rationale": "The policyholder was stationary and was struck from behind, indicating the other driver caused the collision. Rear-end collisions typically assign fault to the striking vehicle."
  },
  "input_tokens": 689,
- "output_tokens": 73
+ "output_tokens": 71
 }

@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Someone keyed the whole side of my car overnight.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "Someone keyed the whole side of my car overnight"
+  ],
+  "rationale": "The damage was caused by deliberate vandalism, with no third party involved. The incident appears to be malicious, not a traffic collision."
+ },
+ "input_tokens": 684,
+ "output_tokens": 72
+}

@@ -17,8 +17,8 @@
   "evidence": [
    "Two vehicles travelling parallel clipped sides on a narrow road"
   ],
-  "rationale": "The description indicates a side swipe collision between two vehicles traveling parallel, which typically results in shared liability. There is no clear indication that our driver was solely at fault or not at fault."
+  "rationale": "The description indicates a side swipe collision between two vehicles traveling parallel, which typically results in shared liability. Without further details, a split liability position is appropriate."
  },
  "input_tokens": 686,
- "output_tokens": 79
+ "output_tokens": 73
 }

@@ -15,12 +15,11 @@
   "liability": "SPLIT",
   "confidence": 0.8,
   "evidence": [
-   "Two vehicles travelling parallel clipped sides on a narrow road",
-   "doors",
-   "third_party_vehicles: 3"
+   "Two vehicles travelling parallel clipped sides",
+   "on a narrow road"
   ],
-  "rationale": "The description indicates a side swipe collision between parallel vehicles, typically resulting in shared liability. The presence of three vehicles suggests a multi-vehicle scenario but the text focuses on two vehicles clipping sides, supporting a SIDE_SWIPE cause with split liability."
+  "rationale": "The description indicates a side swipe collision between two vehicles traveling parallel, which often results in shared liability. The narrow road may have contributed to the incident, supporting a split liability position."
  },
  "input_tokens": 685,
- "output_tokens": 101
+ "output_tokens": 79
 }

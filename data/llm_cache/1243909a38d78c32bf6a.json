@@ -19,8 +19,8 @@
    "another vehicle emerged",
    "we collided"
   ],
-  "rationale": "The collision occurred at a junction while turning right, involving multiple vehicles. Liability is unclear as both parties may share fault in the incident."
+  "rationale": "The collision occurred at a junction while turning right, involving multiple vehicles. Liability is unclear without more detail, so a split position is appropriate."
  },
  "input_tokens": 689,
- "output_tokens": 73
+ "output_tokens": 74
 }

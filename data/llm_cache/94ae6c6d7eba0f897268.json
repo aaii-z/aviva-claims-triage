@@ -18,8 +18,8 @@
    "While reversing out of a driveway",
    "contact occurred with a passing vehicle"
   ],
-  "rationale": "The incident occurred while the policyholder was reversing, which is typically a reversing scenario. The presence of a third-party vehicle suggests a shared or unclear liability, hence SPLIT."
+  "rationale": "The incident occurred during reversing, which is typically a reversing collision. The presence of a third-party vehicle suggests shared or unclear liability."
  },
  "input_tokens": 689,
- "output_tokens": 79
+ "output_tokens": 70
 }

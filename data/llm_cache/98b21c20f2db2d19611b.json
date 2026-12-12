@@ -18,7 +18,7 @@
    "Cyclist entered the carriageway unexpectedly",
    "minor contact occurred"
   ],
-  "rationale": "The contact involved a cyclist entering the carriageway unexpectedly, leading to a side contact with two vehicles. The situation suggests a split liability due to the cyclist's unexpected entry."
+  "rationale": "The contact involved a cyclist entering the carriageway unexpectedly, suggesting a side contact situation. The presence of two third-party vehicles and the nature of contact support a split liability."
  },
  "input_tokens": 687,
  "output_tokens": 77

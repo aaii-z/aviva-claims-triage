@@ -18,8 +18,8 @@
    "stationary in traffic",
    "car struck my rear bumper"
   ],
-  "rationale": "The policyholder was stationary and was struck from behind, indicating a rear-end collision caused by the other party. This typically results in non-fault liability for our driver."
+  "rationale": "Our policyholder was stationary and was struck from behind, indicating the other party caused the collision. Rear-end collisions typically assign non-fault to the struck vehicle."
  },
  "input_tokens": 688,
- "output_tokens": 75
+ "output_tokens": 73
 }

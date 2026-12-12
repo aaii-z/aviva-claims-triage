@@ -18,8 +18,8 @@
    "Vehicle was vandalised overnight",
    "culprit left the scene"
   ],
-  "rationale": "The circumstances indicate deliberate vandalism with no third party involved. Liability is non-fault as the damage was caused by an external malicious act."
+  "rationale": "The circumstances indicate deliberate vandalism with no third party involved. The damage was caused by a malicious act, not a collision."
  },
  "input_tokens": 686,
- "output_tokens": 75
+ "output_tokens": 72
 }

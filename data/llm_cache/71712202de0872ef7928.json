@@ -18,8 +18,8 @@
    "changing lanes",
    "another vehicle in my blind spot made contact"
   ],
-  "rationale": "The policyholder was changing lanes and collided with a vehicle in their blind spot, indicating they moved into an occupied lane. This typically results in fault for the lane-changing driver."
+  "rationale": "The policyholder was changing lanes and collided with a vehicle in their blind spot, indicating fault for moving into an occupied lane. The presence of multiple third-party vehicles and a police report supports the scenario but does not alter liability."
  },
  "input_tokens": 689,
- "output_tokens": 79
+ "output_tokens": 89
 }

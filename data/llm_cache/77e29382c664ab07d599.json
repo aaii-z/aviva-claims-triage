@@ -18,8 +18,8 @@
    "I was stationary in traffic",
    "a car struck my rear bumper"
   ],
-  "rationale": "The claimant was stationary when the rear bumper was hit, indicating a rear-end collision caused by the third party. The presence of multiple third-party vehicles suggests a multi-vehicle scenario."
+  "rationale": "The claimant was stationary when a vehicle hit the rear bumper, indicating a rear-end collision where the other vehicle is likely at fault."
  },
  "input_tokens": 688,
- "output_tokens": 79
+ "output_tokens": 69
 }

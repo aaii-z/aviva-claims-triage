@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I was backing into a parking space and tapped a bollard.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "backing into a parking space",
+   "tapped a bollard",
+   "rear bumper"
+  ],
+  "rationale": "The policyholder was reversing when they hit a stationary object (bollard), indicating fault. No third party was involved, so liability lies with our driver."
+ },
+ "input_tokens": 688,
+ "output_tokens": 75
+}

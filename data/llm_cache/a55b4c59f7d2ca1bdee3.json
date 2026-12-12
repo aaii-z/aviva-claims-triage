@@ -15,12 +15,12 @@
   "liability": "FAULT",
   "confidence": 0.9,
   "evidence": [
-   "I skidded on ice",
+   "skidded on ice",
    "hit a barrier",
    "no other vehicle directly involved"
   ],
   "rationale": "The driver lost control due to icy conditions and collided with a barrier without involvement of other vehicles, indicating fault lies with our policyholder."
  },
  "input_tokens": 693,
- "output_tokens": 72
+ "output_tokens": 71
 }

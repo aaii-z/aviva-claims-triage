@@ -13,14 +13,15 @@
  },
  "output": {
   "cause_code": "LANE_CHANGE_OVERTAKING",
-  "liability": "FAULT",
+  "liability": "SPLIT",
   "confidence": 0.8,
   "evidence": [
    "changing lanes",
-   "another vehicle in my blind spot made contact"
+   "another vehicle in my blind spot made contact",
+   "third_party_vehicles: 3"
   ],
-  "rationale": "The policyholder was changing lanes and collided with a vehicle in their blind spot, indicating fault for moving into an occupied lane. The presence of three third-party vehicles suggests a multi-vehicle scenario but the key cause is lane change."
+  "rationale": "The incident occurred during a lane change with contact from a vehicle in the blind spot, suggesting shared fault. The involvement of three vehicles supports a split liability position."
  },
  "input_tokens": 694,
- "output_tokens": 90
+ "output_tokens": 86
 }

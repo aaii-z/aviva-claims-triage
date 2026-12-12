@@ -14,14 +14,14 @@
  "output": {
   "cause_code": "MULTI_VEHICLE",
   "liability": "SPLIT",
-  "confidence": 0.8,
+  "confidence": 0.7,
   "evidence": [
    "multi-car shunt",
    "Traffic came to a sudden stop",
-   "on the motorway"
+   "motorway"
   ],
-  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, making liability shared or unclear. Sudden stops in multi-vehicle collisions often result in split liability."
+  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, making liability shared or unclear. Sudden stops often lead to split liability among involved parties."
  },
  "input_tokens": 696,
- "output_tokens": 81
+ "output_tokens": 78
 }

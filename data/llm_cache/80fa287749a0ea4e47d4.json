@@ -19,8 +19,8 @@
    "stationary in traffic",
    "car struck my rear bumper"
   ],
-  "rationale": "The policyholder was stationary and was struck from behind, indicating the other driver caused the collision. The damage to the front bumper and radiator supports that the other vehicle hit the policyholder's rear."
+  "rationale": "The policyholder was stationary and was struck from behind, indicating the other driver caused the collision. The damage to the front bumper and radiator supports that the other vehicle hit our policyholder from the rear."
  },
  "input_tokens": 693,
- "output_tokens": 80
+ "output_tokens": 81
 }

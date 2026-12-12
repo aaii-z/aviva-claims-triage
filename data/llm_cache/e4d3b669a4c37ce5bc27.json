@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A car hit me at the roundabout and drove off without stopping.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "hit me at the roundabout",
+   "drove off without stopping"
+  ],
+  "rationale": "The circumstances indicate a third-party vehicle hit the policyholder's car and then left the scene, suggesting a malicious hit and run. The damage to the offside wing supports the collision occurred at the side."
+ },
+ "input_tokens": 690,
+ "output_tokens": 89
+}

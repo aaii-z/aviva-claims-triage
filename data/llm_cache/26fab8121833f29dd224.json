@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Pulling out of a side road, I didn't see a van coming from the right and we collided.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "Pulling out of a side road",
+   "didn't see a van coming from the right",
+   "we collided"
+  ],
+  "rationale": "The policyholder pulled out from a side road and collided with a van coming from the right, indicating fault at a junction or turning scenario."
+ },
+ "input_tokens": 697,
+ "output_tokens": 79
+}

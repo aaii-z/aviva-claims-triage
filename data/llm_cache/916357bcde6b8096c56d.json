@@ -12,15 +12,15 @@
  },
  "output": {
   "cause_code": "JUNCTION_TURNING",
-  "liability": "SPLIT",
-  "confidence": 0.7,
+  "liability": "FAULT",
+  "confidence": 0.9,
   "evidence": [
    "turning right at a junction",
    "another vehicle emerged",
    "we collided"
   ],
-  "rationale": "The collision occurred at a junction during a turn involving another vehicle emerging, which typically results in shared liability. The circumstances do not clearly assign fault to either party."
+  "rationale": "The policyholder was turning right at a junction when the collision occurred, indicating they caused the incident. The description suggests the other vehicle emerged unexpectedly, supporting a fault position for our driver."
  },
  "input_tokens": 691,
- "output_tokens": 78
+ "output_tokens": 81
 }

@@ -1,0 +1,27 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Four cars were involved in a chain collision in fog; I was the second car.",
+  "damage_areas": [
+   "front bumper",
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 3,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "confidence": 0.6,
+  "evidence": [
+   "Four cars were involved in a chain collision",
+   "I was the second car",
+   "fog"
+  ],
+  "rationale": "The incident involved multiple vehicles in a chain collision, indicating a complex scenario with shared responsibility. The fog may have contributed to the collision, but the facts do not specify fault."
+ },
+ "input_tokens": 697,
+ "output_tokens": 84
+}

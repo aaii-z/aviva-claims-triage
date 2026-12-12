@@ -18,8 +18,8 @@
    "car was parked legally",
    "hit by an unknown vehicle"
   ],
-  "rationale": "The policyholder's car was stationary and legally parked when struck by an unknown vehicle, indicating the other party is at fault. This aligns with the PARKED_STATIONARY cause code and typical non-fault liability."
+  "rationale": "The policyholder's car was legally parked and was hit by an unknown vehicle, indicating the other party caused the damage. This aligns with the PARKED_STATIONARY cause code and typically results in NON_FAULT liability for our driver."
  },
  "input_tokens": 689,
- "output_tokens": 87
+ "output_tokens": 91
 }

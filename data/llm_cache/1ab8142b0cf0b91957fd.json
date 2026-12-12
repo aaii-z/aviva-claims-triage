@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I moved into the middle lane to pass a lorry and touched a car that was already there.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "moved into the middle lane to pass a lorry",
+   "touched a car that was already there"
+  ],
+  "rationale": "The driver changed lanes to overtake and made contact with another vehicle already in the lane. Liability is likely shared due to the lane change and contact."
+ },
+ "input_tokens": 697,
+ "output_tokens": 85
+}

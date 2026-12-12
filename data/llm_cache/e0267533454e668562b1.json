@@ -18,8 +18,8 @@
    "Cyclist entered the carriageway unexpectedly",
    "minor contact occurred"
   ],
-  "rationale": "The cyclist unexpectedly entered the carriageway causing minor contact, indicating our driver likely at fault. The presence of two third party vehicles suggests a multi-vehicle scenario but the main cause is the cyclist's unexpected entry."
+  "rationale": "The cyclist unexpectedly entered the carriageway causing minor contact, indicating our driver likely had limited time to react. This supports a fault position for our policyholder in this pedestrian/cyclist incident."
  },
  "input_tokens": 687,
- "output_tokens": 87
+ "output_tokens": 83
 }

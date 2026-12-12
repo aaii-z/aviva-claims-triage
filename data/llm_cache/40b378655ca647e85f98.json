@@ -16,11 +16,10 @@
   "confidence": 0.6,
   "evidence": [
    "Traffic came to a sudden stop",
-   "causing a multi-car shunt",
-   "on the motorway"
+   "multi-car shunt on the motorway"
   ],
-  "rationale": "The circumstances describe a multi-car incident on the motorway, indicating multiple vehicles involved. The presence of a third-party vehicle suggests shared or unclear liability."
+  "rationale": "The incident involved multiple vehicles and a sudden stop, indicating a multi-vehicle collision. The presence of a third party suggests shared or unclear liability."
  },
  "input_tokens": 691,
- "output_tokens": 80
+ "output_tokens": 76
 }

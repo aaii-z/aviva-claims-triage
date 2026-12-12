@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A car overtook me and cut back in too early, catching my front corner.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "SPLIT",
+  "confidence": 0.8,
+  "evidence": [
+   "A car overtook me and cut back in too early",
+   "catching my front corner"
+  ],
+  "rationale": "The third vehicle overtook the policyholder's vehicle and then cut back in prematurely, causing the collision. The facts suggest a lane change or overtaking incident, which is often a split liability."
+ },
+ "input_tokens": 692,
+ "output_tokens": 91
+}

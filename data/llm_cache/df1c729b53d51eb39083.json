@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I was backing into a parking space and tapped a bollard.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PARKED_STATIONARY",
+  "liability": "NON_FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "backing into a parking space",
+   "tapped a bollard",
+   "rear bumper"
+  ],
+  "rationale": "The vehicle was stationary and the damage was caused while reversing into a parking space, indicating the vehicle was not at fault."
+ },
+ "input_tokens": 688,
+ "output_tokens": 73
+}

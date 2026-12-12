@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I was sat at the traffic lights when the van behind rolled into me.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "van behind rolled into me",
+   "sat at the traffic lights"
+  ],
+  "rationale": "The vehicle was stationary at traffic lights when hit from behind by the van, indicating a rear-end collision caused by the third party. The damage to the rear bumper supports this."
+ },
+ "input_tokens": 690,
+ "output_tokens": 77
+}

@@ -13,14 +13,14 @@
  "output": {
   "cause_code": "JUNCTION_TURNING",
   "liability": "SPLIT",
-  "confidence": 0.7,
+  "confidence": 0.8,
   "evidence": [
    "turning right at a junction",
    "another vehicle emerged",
    "we collided"
   ],
-  "rationale": "The collision occurred at a junction while turning right, involving another vehicle emerging, which suggests shared responsibility. Without further details on fault, a split liability is appropriate."
+  "rationale": "The collision occurred at a junction while turning right, with another vehicle emerging, suggesting shared responsibility. Without further details, a split liability is appropriate."
  },
  "input_tokens": 690,
- "output_tokens": 78
+ "output_tokens": 75
 }

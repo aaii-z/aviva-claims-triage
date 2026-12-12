@@ -18,8 +18,8 @@
    "While reversing out of a driveway",
    "contact occurred with a passing vehicle"
   ],
-  "rationale": "The policyholder was reversing when contact occurred, indicating fault. The presence of a passing vehicle supports the reversing cause code."
+  "rationale": "The policyholder was reversing when contact occurred with another vehicle, indicating fault lies with our driver. The description clearly states reversing, supporting the REVERSING cause code and FAULT liability."
  },
  "input_tokens": 691,
- "output_tokens": 66
+ "output_tokens": 79
 }

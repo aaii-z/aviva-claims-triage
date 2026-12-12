@@ -18,8 +18,8 @@
    "Two vehicles travelling parallel clipped sides",
    "on a narrow road"
   ],
-  "rationale": "The description indicates a side swipe collision between two vehicles traveling parallel, which often results in shared liability. The narrow road may have contributed to the incident, supporting a split liability position."
+  "rationale": "The description indicates a side swipe collision between two vehicles traveling parallel, which commonly results in shared liability. The narrow road may contribute to the difficulty in avoiding contact, supporting a split liability position."
  },
  "input_tokens": 685,
- "output_tokens": 79
+ "output_tokens": 81
 }

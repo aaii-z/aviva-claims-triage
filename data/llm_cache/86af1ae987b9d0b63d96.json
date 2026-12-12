@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I opened my car door and a cyclist rode into it.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "PEDESTRIAN_CYCLIST",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "cyclist rode into it",
+   "opened my car door"
+  ],
+  "rationale": "The cyclist collided with the open car door, involving a pedestrian/cyclist. Liability is likely shared as the driver opened the door into the cyclist."
+ },
+ "input_tokens": 686,
+ "output_tokens": 76
+}

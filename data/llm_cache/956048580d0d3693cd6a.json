@@ -19,8 +19,8 @@
    "multi-car shunt",
    "on the motorway"
   ],
-  "rationale": "The incident involved multiple vehicles in a shunt caused by sudden stopping, making liability shared or unclear. The motorway setting and multiple vehicles support a multi-vehicle cause code with split liability."
+  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, indicating a multi-vehicle cause. Liability is split due to the complexity and involvement of several parties."
  },
  "input_tokens": 691,
- "output_tokens": 85
+ "output_tokens": 81
 }

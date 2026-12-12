@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I didn't stop in time and hit the car in front when it braked suddenly.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REAR_END",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "didn't stop in time",
+   "hit the car in front",
+   "braked suddenly"
+  ],
+  "rationale": "The policyholder admits to hitting the car in front, indicating a rear-end collision caused by their failure to stop in time. This supports a fault liability for our driver."
+ },
+ "input_tokens": 692,
+ "output_tokens": 78
+}

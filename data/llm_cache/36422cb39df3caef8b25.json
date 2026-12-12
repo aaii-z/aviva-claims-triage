@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "A delivery van reversing into the loading bay hit my car while it was parked.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REVERSING",
+  "liability": "FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "delivery van reversing into the loading bay",
+   "hit my car while it was parked"
+  ],
+  "rationale": "The circumstances indicate the delivery van was reversing and hit the parked car, suggesting fault on the van driver. The damage to the rear bumper supports this."
+ },
+ "input_tokens": 691,
+ "output_tokens": 74
+}

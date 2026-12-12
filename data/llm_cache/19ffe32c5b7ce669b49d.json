@@ -15,12 +15,10 @@
   "liability": "SPLIT",
   "confidence": 0.7,
   "evidence": [
-   "clipped sides on a narrow road",
-   "doors damage",
-   "third party present"
+   "clipped sides on a narrow road"
   ],
-  "rationale": "The vehicles involved clipped sides while travelling parallel, indicating a side swipe collision. Multiple vehicles and the absence of fault details suggest a split liability."
+  "rationale": "The vehicles involved in a side contact while traveling parallel on a narrow road suggest a side swipe. The presence of multiple third-party vehicles and the nature of the contact support a split liability."
  },
  "input_tokens": 685,
- "output_tokens": 74
+ "output_tokens": 76
 }

@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Pulling out of a side road, I didn't see a van coming from the right and we collided.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "Pulling out of a side road",
+   "we collided"
+  ],
+  "rationale": "The customer was pulling out of a side road and collided with a van coming from the right, indicating a junction or turning situation. Liability is split due to the customer's failure to see the van."
+ },
+ "input_tokens": 697,
+ "output_tokens": 82
+}

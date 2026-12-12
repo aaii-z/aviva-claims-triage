@@ -18,8 +18,8 @@
    "While reversing out of a driveway",
    "contact occurred with a passing vehicle"
   ],
-  "rationale": "The incident occurred while reversing, which is typically a reversing maneuver. The presence of a third-party vehicle suggests a possible shared or unclear liability."
+  "rationale": "The incident occurred while reversing, which is typically a reversing collision. The presence of a third-party vehicle suggests shared or unclear liability."
  },
  "input_tokens": 689,
- "output_tokens": 72
+ "output_tokens": 70
 }

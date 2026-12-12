@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Our wing mirrors touched as we squeezed past each other on a country lane.",
+  "damage_areas": [
+   "doors"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "confidence": 0.8,
+  "evidence": [
+   "Our wing mirrors touched",
+   "squeezed past each other on a country lane"
+  ],
+  "rationale": "The contact involved wing mirrors and occurred during passing on a country lane, indicating a side swipe. Liability is split as both parties contributed to the contact."
+ },
+ "input_tokens": 689,
+ "output_tokens": 78
+}
