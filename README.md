@@ -29,7 +29,7 @@ Open http://localhost:8080 (API docs at http://localhost:8000/docs).
 **Without Docker** you need **Python 3.13+** with [uv](https://docs.astral.sh/uv/), and **Node 22+** with npm.
 
 ```bash
-cp .env.example .env          # replay mode by default: no API key or internet needed
+cp .env.example .env          # replay mode by default: no API key needed, and offline once installed
 
 # terminal 1: backend on http://localhost:8000 (API docs at /docs)
 cd backend
