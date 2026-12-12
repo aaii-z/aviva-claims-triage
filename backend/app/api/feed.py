@@ -25,6 +25,11 @@ def _status(sim: ReplaySimulator) -> FeedStatus:
     return FeedStatus(playing=sim.playing, speed=sim.speed, sent=sim.sent, total=sim.total)
 
 
+@router.get("")
+async def status(sim: Sim) -> FeedStatus:
+    return _status(sim)
+
+
 @router.post("/play")
 async def play(sim: Sim) -> FeedStatus:
     sim.play()

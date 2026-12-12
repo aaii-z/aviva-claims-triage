@@ -39,6 +39,15 @@ def test_status_filter_validated(client):
     assert client.get("/api/claims?status=bogus").status_code == 422
 
 
+def test_feed_status(client):
+    assert client.get("/api/feed").json() == {
+        "playing": False,
+        "speed": 1e6,
+        "sent": 0,
+        "total": 50,
+    }
+
+
 def test_speed_must_be_positive(client):
     assert client.post("/api/feed/speed", json={"speed": 0}).status_code == 422
     assert client.post("/api/feed/speed", json={"speed": 120}).json()["speed"] == 120

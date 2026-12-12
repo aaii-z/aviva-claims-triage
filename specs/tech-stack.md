@@ -52,7 +52,7 @@ Set by `LLM_MODE`:
 
 - `pytest` (+ FastAPI `TestClient`) for unit, integration and WebSocket tests.
 - `ruff` for lint and format.
-- Frontend: `tsc --noEmit` and `eslint`.
+- Frontend: `tsc --noEmit`, `oxlint` (the current Vite template's linter) and `vitest` for pure logic.
 - An evaluation script with a hand-labelled set (`eval/`), separate from tests.
 
 ## Not using (and why)

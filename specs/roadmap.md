@@ -27,9 +27,9 @@ Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 - [x] Workload endpoint: counts by status and band, claims per hour
 
 ## Phase 4: Dashboard (React)
-- [ ] Live priority queue over WebSocket
-- [ ] Claim detail: indicators, priority reasons, suggestion with evidence, flags, audit timeline
-- [ ] Decision form, workload panel, question box, feed controls
+- [x] Live priority queue over WebSocket
+- [x] Claim detail: indicators, priority reasons, suggestion with evidence, flags, audit timeline
+- [x] Decision form, workload panel, question box, feed controls
 
 ## Phase 5: Evaluation and delivery
 - [ ] Hand-labelled set for all 50 claims; accuracy, macro F1, confusion matrix; rules baseline vs LLM
