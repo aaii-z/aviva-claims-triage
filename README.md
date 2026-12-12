@@ -9,9 +9,24 @@ The handler confirms or overrides the suggestion, and every step is audited. A q
 
 ![Dashboard with an uncertain claim open](docs/screenshots/dashboard-uncertain-claim.png)
 
+## How it works
+
+![Architecture: feed, queue, services, repository, SQLite, LLM and the React dashboard](docs/architecture.png)
+
+Claims flow from the feed through ingest and triage into SQLite. Every change is pushed to the dashboard over a WebSocket, and the handler reads, decides and asks questions over REST. Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Run it
 
-You need **Python 3.13+** with [uv](https://docs.astral.sh/uv/), and **Node 22+** with npm.
+**With Docker** (nothing else to install):
+
+```bash
+cp .env.example .env          # optional: replay mode is the default
+docker compose up --build
+```
+
+Open http://localhost:8080 (API docs at http://localhost:8000/docs).
+
+**Without Docker** you need **Python 3.13+** with [uv](https://docs.astral.sh/uv/), and **Node 22+** with npm.
 
 ```bash
 cp .env.example .env          # replay mode by default: no API key or internet needed
@@ -98,6 +113,7 @@ docs/  specs/
 - **No sign-in.** The handler's name is typed in the header.
 - **Two handlers deciding the same claim at once:** the last one wins. Both decisions stay in the history.
 - **One process.** An in-memory queue, triage inline, SQLite.
+- **In Docker, `live` mode's new replies stay inside the container** and are lost when it is removed.
 - **The database resets on every start** (`RESET_DB_ON_START=true`), because the feed replays from the first claim.
 - **The labelled sets are small** (10 + 20 distinct texts) and labelled by one person.
 

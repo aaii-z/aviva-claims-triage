@@ -35,7 +35,7 @@ Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 - [x] Hand-labelled sets (50 sample claims + 20 held-out texts); accuracy, macro F1, mistakes list; rules baseline vs nano vs mini
 - [x] Cost, latency and run-to-run stability (3 live runs)
 - [x] README, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`
-- [ ] Docker Compose (skipped: two commands run it; listed as a production step)
+- [x] Docker Compose (added after Phase 5: backend image + nginx serving the built frontend)
 
 ---
 

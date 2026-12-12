@@ -2,17 +2,7 @@
 
 ## The big picture
 
-```
- Claim feed (replay simulator) ──► asyncio.Queue ──► Ingest ──► Triage pipeline (LangGraph)
-   play / pause / speed                            store + audit     rules + LLM + checks + priority
-                                                         │                 │
-                                                         ▼                 ▼
-                                              Repository (only place with SQL) ──► SQLite
-                                                         ▲
- React dashboard ◄──── WebSocket: claim.received / claim.updated ──── ConnectionHub
-        │                                                ▲
-        └──── REST: read claims, decide, ask a question ─┘  FastAPI
-```
+![Architecture: feed, queue, services, repository, SQLite, LLM and the React dashboard](architecture.png)
 
 One backend process holds everything, which makes it easy to run and demo. Each part sits behind a small interface, so it can be swapped for the production version without touching the rest (see the table at the end).
 
@@ -32,15 +22,42 @@ One backend process holds everything, which makes it easy to run and demo. Each 
 
 ## Life of a claim
 
+```mermaid
+sequenceDiagram
+    participant F as Claim feed
+    participant I as Ingest
+    participant T as Triage
+    participant S as Decisions
+    participant R as Repository + SQLite
+    participant H as ConnectionHub
+    participant D as Dashboard
+    participant U as Handler
+    F->>I: record (via asyncio.Queue)
+    I->>R: save claim + audit event (one transaction)
+    I->>H: claim.received
+    H-->>D: new row appears
+    I->>T: triage the claim
+    T->>R: save assessment + LLM call + audit event
+    T->>H: claim.updated
+    H-->>D: priority, suggestion and flags appear
+    U->>D: confirm or override (with a reason)
+    D->>S: POST decision (REST)
+    S->>R: save decision + status + audit event (one transaction)
+    S->>H: claim.updated
+    H-->>D: every open dashboard updates
+```
+
 1. **Arrive.** The simulator replays `data/enol_claims.json` in time order (speed adjustable) and puts each record on an `asyncio.Queue`.
 2. **Store.** The ingest service validates the record (Pydantic) and saves it with status `new`. It writes the audit event `claim.received` in the same transaction, then pushes `claim.received` to every dashboard. Saving the same claim twice does nothing, so a replayed feed cannot duplicate claims.
 3. **Triage** (LangGraph):
 
-   ```
-   validate ──ok──► rules ──► llm_classify ──ok──────► cross_check ──► score
-      │                            │                      ▲
-      │                            └─failed─► fallback ───┘
-      └──invalid (empty or too-long text)──────────────────────────────► score
+   ```mermaid
+   flowchart LR
+     validate -- ok --> rules --> llm_classify
+     llm_classify -- ok --> cross_check
+     llm_classify -- failed --> fallback --> cross_check
+     cross_check --> score
+     validate -- "invalid (empty or too-long text)" --> score
    ```
 
    - **rules**: a keyword guess for the cause code. Used to check the LLM's answer and as the fallback.
@@ -151,6 +168,6 @@ React + TypeScript + Vite with plain CSS. There is no state library and no UI ki
 | In-process WebSocket hub | Redis pub/sub, so several API servers can push the same events |
 | Handler name typed in the header | Sign-in through the identity provider (Entra ID), roles for handler and team lead |
 | Last decision wins if two handlers act at once | Claim assignment or a version check that returns 409 Conflict |
-| Two commands to run, on one machine | Container images (Docker) and a CI pipeline that runs the tests and the evaluation |
+| Docker Compose on one machine | Images in a registry, deployed to a managed platform (for example Azure Container Apps), and a CI pipeline that runs the tests and the evaluation |
 | OpenRouter | The approved provider (for example Azure OpenAI in a UK region), with a data agreement |
 | Cost and latency in a table | OpenTelemetry or Langfuse traces, plus alerts on failure rate and agreement rate |

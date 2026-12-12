@@ -1,0 +1,27 @@
+# docker compose up --build   then open http://localhost:8080
+# Settings come from .env if it exists (Compose reads it); otherwise replay mode, no key needed.
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      LLM_MODE: ${LLM_MODE:-replay}
+      LLM_MODEL: ${LLM_MODEL:-openai/gpt-4.1-mini}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      RESET_DB_ON_START: "true"
+    ports:
+      - "8000:8000" # API docs at http://localhost:8000/docs
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy

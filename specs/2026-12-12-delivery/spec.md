@@ -8,7 +8,7 @@
 - Compared: the keyword rules (the baseline), `gpt-4.1-nano` and `gpt-4.1-mini`, both run through the full pipeline (with fallback and cross-checks).
 - `README.md`, `docs/ARCHITECTURE.md`, `docs/EVALUATION.md`.
 
-Not in this phase: Docker (the run steps are two commands), LLM-as-judge, a bigger labelled set.
+Not in this phase: LLM-as-judge, a bigger labelled set.
 
 ## Decisions
 
