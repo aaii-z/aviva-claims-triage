@@ -14,11 +14,11 @@ Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 - [x] `/ws` WebSocket hub pushing `claim.received` events (`claim.updated` arrives with triage in Phase 2)
 
 ## Phase 2: Triage (rules + LLM)
-- [ ] Priority scorer: weights in config, score, band P1–P4, reasons; vulnerable customer is always P1
-- [ ] Data checks: text vs damage area, vehicle count, missing cost, no photos
-- [ ] Rules-only cause-code baseline (keywords), used for fallback and evaluation
-- [ ] LangGraph pipeline: validate → rules → classify (LLM) → [fallback] → cross-check → score
-- [ ] Structured LLM output (cause code, liability, confidence, evidence); `live` / `replay` / `fake` modes; every call logged
+- [x] Priority scorer: weights in config, score, band P1–P4, reasons; vulnerable customer is always P1
+- [x] Data checks: text vs damage area, vehicle count, missing cost, no photos
+- [x] Rules-only cause-code baseline (keywords), used for fallback and evaluation
+- [x] LangGraph pipeline: validate → rules → classify (LLM) → [fallback] → cross-check → score
+- [x] Structured LLM output (cause code, liability, confidence, evidence); `live` / `replay` / `fake` modes; every call logged
 
 ## Phase 3: Handler actions and questions
 - [ ] Confirm or override a suggestion (override needs a reason); status new → triaged → decided

@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "damage_areas": [
+   "windscreen"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "changing lanes",
+   "another vehicle in my blind spot"
+  ],
+  "rationale": "The claimant was changing lanes when contact occurred, indicating a lane change or overtaking situation. The contact in the blind spot suggests a possible fault on the part of the claimant or the third party, leading to a split liability assessment."
+ },
+ "input_tokens": 690,
+ "output_tokens": 90
+}

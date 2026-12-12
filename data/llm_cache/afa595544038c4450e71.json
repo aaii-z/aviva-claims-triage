@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 3,
+  "police_reported": true
+ },
+ "output": {
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "confidence": 0.6,
+  "evidence": [
+   "Cyclist entered the carriageway unexpectedly",
+   "minor contact occurred",
+   "third_party_present"
+  ],
+  "rationale": "The involvement of three vehicles and a cyclist suggests a multi-vehicle scenario with shared responsibility. The contact was minor and involved a cyclist entering unexpectedly, leading to a split liability assessment."
+ },
+ "input_tokens": 689,
+ "output_tokens": 84
+}

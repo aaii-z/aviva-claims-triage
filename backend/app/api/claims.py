@@ -4,7 +4,7 @@ from fastapi import APIRouter, Depends, HTTPException
 
 from app.api.deps import get_repo
 from app.db.repository import ClaimRepository
-from app.domain.models import Claim, ClaimStatus, ClaimSummary
+from app.domain.models import Assessment, Claim, ClaimStatus, ClaimSummary
 
 router = APIRouter(prefix="/api/claims", tags=["claims"])
 Repo = Annotated[ClaimRepository, Depends(get_repo)]
@@ -21,3 +21,11 @@ async def get_claim(claim_id: str, repo: Repo) -> Claim:
     if claim is None:
         raise HTTPException(status_code=404, detail=f"claim {claim_id} not found")
     return claim
+
+
+@router.get("/{claim_id}/assessment")
+async def get_assessment(claim_id: str, repo: Repo) -> Assessment:
+    assessment = repo.latest_assessment(claim_id)
+    if assessment is None:
+        raise HTTPException(status_code=404, detail=f"no assessment for claim {claim_id}")
+    return assessment

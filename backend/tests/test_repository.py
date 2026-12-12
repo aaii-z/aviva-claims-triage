@@ -44,7 +44,7 @@ def test_get_unknown_returns_none(repo):
 def test_migrations_can_run_twice(repo):
     migrate(repo._conn)
     versions = repo._conn.execute("SELECT version FROM schema_migrations").fetchall()
-    assert [v[0] for v in versions] == ["001_init"]
+    assert [v[0] for v in versions] == ["001_init", "002_assessment_details"]
 
 
 def test_audit_events_are_append_only(repo, records):

@@ -7,16 +7,18 @@ from app.db.repository import ClaimRepository
 from app.domain.models import Claim
 from app.feed.source import ClaimSource
 from app.realtime.hub import ConnectionHub
+from app.services.triage import TriageService
 
 log = logging.getLogger(__name__)
 
 
 class IngestService:
-    """Validates a raw record, stores it once, and tells the dashboards."""
+    """Validates a raw record, stores it once, tells the dashboards, then triages it."""
 
-    def __init__(self, repo: ClaimRepository, hub: ConnectionHub) -> None:
+    def __init__(self, repo: ClaimRepository, hub: ConnectionHub, triage: TriageService) -> None:
         self._repo = repo
         self._hub = hub
+        self._triage = triage
 
     async def handle(self, record: dict) -> bool:
         try:
@@ -36,6 +38,9 @@ class IngestService:
                 "data": summary.model_dump(mode="json"),
             }
         )
+        # shortcut: triage runs inline, one claim at a time. At volume, put claims on a
+        # separate triage queue with several workers.
+        await self._triage.triage(claim)
         return True
 
 

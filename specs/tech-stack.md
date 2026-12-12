@@ -26,7 +26,7 @@
 | Real-time | **WebSocket** (FastAPI native) | Push new claims and updates to every open dashboard |
 | Event bus | `asyncio.Queue` behind an interface | Kafka / Azure Event Hubs in production, same interface |
 | AI workflow | **LangGraph** | Explicit, testable steps; conditional fallback; matches the team's direction |
-| LLM access | `langchain-openai` pointed at **OpenRouter** (OpenAI-compatible) | One key, any model; model is a config value |
+| LLM access | `openai` SDK pointed at **OpenRouter** (OpenAI-compatible), `chat.completions.parse` with a Pydantic schema | One key, any model; model is a config value; direct access to token usage and cost |
 | Frontend | **React + TypeScript + Vite**, plain CSS | Dedicated app, fast dev loop, no UI framework needed |
 
 ## LLM modes
@@ -42,7 +42,7 @@ Set by `LLM_MODE`:
 | Variable | Default | Meaning |
 |---|---|---|
 | `OPENROUTER_API_KEY` | none | Needed for `live` mode only |
-| `LLM_MODEL` | set in phase 4 | Model id on OpenRouter |
+| `LLM_MODEL` | `openai/gpt-4.1-mini` | Model id on OpenRouter |
 | `LLM_MODE` | `replay` | `live`, `replay` or `fake` |
 | `DATABASE_PATH` | `data/triage.db` | SQLite file |
 | `FEED_SPEED` | `60` | Simulator speed-up (60 = 1 real second per claim minute) |

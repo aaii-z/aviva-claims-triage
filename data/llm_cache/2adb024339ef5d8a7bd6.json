@@ -1,0 +1,24 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Two vehicles travelling parallel clipped sides on a narrow road.",
+  "damage_areas": [
+   "boot lid"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": true
+ },
+ "output": {
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "confidence": 0.8,
+  "evidence": [
+   "Two vehicles travelling parallel clipped sides on a narrow road"
+  ],
+  "rationale": "The description indicates a side swipe collision between two vehicles traveling parallel, which typically results in shared liability. The narrow road context supports the likelihood of mutual fault."
+ },
+ "input_tokens": 687,
+ "output_tokens": 73
+}

@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Vehicle was vandalised overnight and the culprit left the scene.",
+  "damage_areas": [
+   "boot lid"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "MALICIOUS_HIT_AND_RUN",
+  "liability": "NON_FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "Vehicle was vandalised overnight",
+   "culprit left the scene"
+  ],
+  "rationale": "The damage was caused by vandalism, which is a malicious act by a third party. There are no third-party vehicles involved, indicating no fault on the policyholder's part."
+ },
+ "input_tokens": 688,
+ "output_tokens": 83
+}

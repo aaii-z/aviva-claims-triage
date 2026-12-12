@@ -1,7 +1,8 @@
 from datetime import datetime
 from enum import StrEnum
+from typing import Literal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class CauseCode(StrEnum):
@@ -27,6 +28,13 @@ class ClaimStatus(StrEnum):
     NEW = "new"
     TRIAGED = "triaged"
     DECIDED = "decided"
+
+
+class PriorityBand(StrEnum):
+    P1 = "P1"
+    P2 = "P2"
+    P3 = "P3"
+    P4 = "P4"
 
 
 class FeedModel(BaseModel):
@@ -122,3 +130,44 @@ class ClaimSummary(BaseModel):
     commercial: bool
     tp_insurer: str | None
     estimated_cost_gbp: int | None
+    # From the latest assessment; empty until the claim is triaged.
+    priority_score: int | None = None
+    priority_band: PriorityBand | None = None
+    cause_code: CauseCode | None = None
+    liability: Liability | None = None
+    uncertain: bool | None = None
+
+
+class Suggestion(BaseModel):
+    """A cause code and liability for one claim, from the LLM or the keyword rules."""
+
+    cause_code: CauseCode
+    liability: Liability
+    confidence: float = Field(ge=0, le=1)
+    evidence: list[str] = Field(default_factory=list, max_length=5)
+    rationale: str = Field(default="", max_length=800)
+
+
+class Flag(BaseModel):
+    code: str
+    message: str
+
+
+class Priority(BaseModel):
+    score: int
+    band: PriorityBand
+    reasons: list[str]
+
+
+class Assessment(BaseModel):
+    """What the system suggests for a claim. Never a decision: a handler decides."""
+
+    claim_id: str
+    suggestion: Suggestion | None  # None only when the record had no usable text
+    source: Literal["llm", "rules_fallback", "none"]
+    uncertain: bool
+    flags: list[Flag]
+    priority: Priority
+    model: str | None
+    prompt_version: str | None
+    trace: list[str]

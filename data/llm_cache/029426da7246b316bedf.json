@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "damage_areas": [
+   "front bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 2,
+  "police_reported": true
+ },
+ "output": {
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "Traffic came to a sudden stop",
+   "multi-car shunt",
+   "motorway"
+  ],
+  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, making liability shared or unclear. Sudden stops often lead to split liability in multi-vehicle collisions."
+ },
+ "input_tokens": 692,
+ "output_tokens": 80
+}

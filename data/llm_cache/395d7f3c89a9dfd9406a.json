@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "damage_areas": [
+   "windscreen"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 3,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "changing lanes",
+   "another vehicle in my blind spot made contact"
+  ],
+  "rationale": "The policyholder was changing lanes and collided with a vehicle in their blind spot, indicating they moved into an occupied lane. This typically results in fault for the lane-changing driver."
+ },
+ "input_tokens": 690,
+ "output_tokens": 79
+}
