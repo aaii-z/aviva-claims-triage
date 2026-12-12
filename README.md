@@ -112,14 +112,13 @@ data/            sample claims, labelled eval sets, saved LLM replies
 docs/  specs/
 ```
 
-## Known limits (pilot)
+## Before production
 
-- **No sign-in.** The handler's name is typed in the header.
-- **Two handlers deciding the same claim at once:** the last one wins. Both decisions stay in the history.
-- **One process.** An in-memory queue, triage inline, SQLite.
-- **In Docker, `live` mode's new replies stay inside the container** and are lost when it is removed.
-- **Langfuse traces include the whole claim** (location, policy number). Fine for this synthetic data; with real claims, use a self-hosted Langfuse inside the company network.
-- **The database resets on every start** (`RESET_DB_ON_START=true`), because the feed replays from the first claim.
-- **The labelled sets are small** (10 + 20 distinct texts) and labelled by one person.
+This is a pilot. The main changes for production:
 
-The production path for each of these is in [ARCHITECTURE.md](docs/ARCHITECTURE.md#pilot-vs-production).
+- **Sign-in and roles** through the company identity provider (for example Entra ID), and claim locking so two handlers can't decide the same claim at once.
+- **Durable infrastructure:** Postgres instead of SQLite, and a message queue with separate triage workers instead of the in-process queue.
+- **Data protection:** PII redaction before text reaches the model or the traces, an approved model in a UK region, and Langfuse self-hosted inside the company network.
+- **A bigger evaluation set** labelled by claims experts, run in CI on every prompt or model change.
+
+More detail in [ARCHITECTURE.md](docs/ARCHITECTURE.md#pilot-vs-production).
