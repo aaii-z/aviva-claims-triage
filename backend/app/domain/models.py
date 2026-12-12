@@ -162,6 +162,7 @@ class Priority(BaseModel):
 class Assessment(BaseModel):
     """What the system suggests for a claim. Never a decision: a handler decides."""
 
+    id: int | None = None  # set once stored
     claim_id: str
     suggestion: Suggestion | None  # None only when the record had no usable text
     source: Literal["llm", "rules_fallback", "none"]
@@ -171,3 +172,57 @@ class Assessment(BaseModel):
     model: str | None
     prompt_version: str | None
     trace: list[str]
+
+
+MIN_OVERRIDE_REASON_CHARS = 10
+
+
+class DecisionIn(BaseModel):
+    handler: str = Field(min_length=1, max_length=80)
+    cause_code: CauseCode
+    liability: Liability
+    reason: str | None = Field(default=None, max_length=1000)
+
+
+class Decision(BaseModel):
+    id: int
+    claim_id: str
+    assessment_id: int | None
+    decided_at: datetime
+    handler: str
+    cause_code: CauseCode
+    liability: Liability
+    agreed: bool  # True = confirmed the suggestion, False = override
+    reason: str | None
+
+
+class AuditEvent(BaseModel):
+    at: datetime
+    actor: str
+    event_type: str
+    details: dict
+
+
+class HourCount(BaseModel):
+    hour: str  # "08" .. "16", feed time
+    received: int
+    decided: int
+
+
+class AIHealth(BaseModel):
+    llm_calls: int
+    failed_calls: int
+    fallback_share: float | None  # share of triaged claims that used the keyword fallback
+    total_cost_usd: float
+    mean_latency_ms: float | None
+
+
+class Workload(BaseModel):
+    total: int
+    by_status: dict[str, int]
+    open_by_band: dict[str, int]  # not yet decided
+    open_uncertain: int
+    decisions: int
+    agreement_rate: float | None  # share of latest decisions that confirmed the AI
+    per_hour: list[HourCount]
+    ai: AIHealth

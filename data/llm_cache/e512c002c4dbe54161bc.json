@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I was changing lanes when another vehicle in my blind spot made contact.",
+  "damage_areas": [
+   "front bumper",
+   "radiator"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 3,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LANE_CHANGE_OVERTAKING",
+  "liability": "FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "changing lanes",
+   "another vehicle in my blind spot made contact"
+  ],
+  "rationale": "The policyholder was changing lanes and collided with a vehicle in their blind spot, indicating fault for moving into an occupied lane. The presence of three third-party vehicles suggests a multi-vehicle scenario but the key cause is lane change."
+ },
+ "input_tokens": 694,
+ "output_tokens": 90
+}

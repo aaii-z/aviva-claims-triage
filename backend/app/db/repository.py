@@ -2,16 +2,30 @@ import json
 import sqlite3
 from datetime import UTC, datetime
 
-from app.domain.models import Assessment, Claim, ClaimStatus, ClaimSummary
-from app.triage.llm import LLMCall
+from app.db import claim_query
+from app.domain.models import (
+    AIHealth,
+    Assessment,
+    Claim,
+    ClaimStatus,
+    ClaimSummary,
+    Decision,
+    DecisionIn,
+    HourCount,
+    Workload,
+)
+from app.llm.client import LLMCall
+from app.questions.spec import Group, QueryResult, QuerySpec
 
 # Each claim joined to its latest assessment (if any).
+CLAIMS_FROM = (
+    " FROM claims c LEFT JOIN assessments a ON a.id = "
+    "(SELECT MAX(id) FROM assessments WHERE claim_id = c.claim_id)"
+)
 SUMMARY_SELECT = (
     "SELECT c.claim_id, c.received_at, c.status, c.location, c.vulnerable, c.injury, "
     "c.represented, c.drivable, c.commercial, c.tp_insurer, c.estimated_cost_gbp, "
-    "a.priority_score, a.priority_band, a.cause_code, a.liability, a.uncertain "
-    "FROM claims c LEFT JOIN assessments a ON a.id = "
-    "(SELECT MAX(id) FROM assessments WHERE claim_id = c.claim_id)"
+    "a.priority_score, a.priority_band, a.cause_code, a.liability, a.uncertain" + CLAIMS_FROM
 )
 # Band first (the vulnerable floor rule can lift a low score to P1), then score, then oldest.
 QUEUE_ORDER = (
@@ -90,23 +104,7 @@ class ClaimRepository:
         s = assessment.suggestion
         with self._conn:
             if call:
-                self._conn.execute(
-                    "INSERT INTO llm_calls (claim_id, at, purpose, model, prompt_version, "
-                    "input_tokens, output_tokens, cost_usd, latency_ms, outcome, error) "
-                    "VALUES (?, ?, 'classify', ?, ?, ?, ?, ?, ?, ?, ?)",
-                    (
-                        assessment.claim_id,
-                        _now(),
-                        call.model,
-                        call.prompt_version,
-                        call.input_tokens,
-                        call.output_tokens,
-                        call.cost_usd,
-                        call.latency_ms,
-                        call.outcome,
-                        call.error,
-                    ),
-                )
+                self._insert_llm_call(call, assessment.claim_id)
             cur = self._conn.execute(
                 "INSERT INTO assessments (claim_id, created_at, priority_score, priority_band, "
                 "priority_reasons, cause_code, liability, confidence, evidence, rationale, "
@@ -170,6 +168,7 @@ class ClaimRepository:
             }
         return Assessment.model_validate(
             {
+                "id": r["id"],
                 "claim_id": claim_id,
                 "suggestion": suggestion,
                 "source": r["source"],
@@ -184,6 +183,151 @@ class ClaimRepository:
                 "prompt_version": r["prompt_version"],
                 "trace": json.loads(r["trace"] or "[]"),
             }
+        )
+
+    def log_llm_call(self, call: LLMCall, claim_id: str | None = None) -> None:
+        with self._conn:
+            self._insert_llm_call(call, claim_id)
+
+    def _insert_llm_call(self, call: LLMCall, claim_id: str | None) -> None:
+        self._conn.execute(
+            "INSERT INTO llm_calls (claim_id, at, purpose, model, prompt_version, input_tokens, "
+            "output_tokens, cost_usd, latency_ms, outcome, error) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (
+                claim_id,
+                _now(),
+                call.purpose,
+                call.model,
+                call.prompt_version,
+                call.input_tokens,
+                call.output_tokens,
+                call.cost_usd,
+                call.latency_ms,
+                call.outcome,
+                call.error,
+            ),
+        )
+
+    def add_decision(
+        self, claim_id: str, assessment_id: int | None, body: DecisionIn, agreed: bool
+    ) -> Decision:
+        """Store the decision, mark the claim decided and audit it, in one transaction."""
+        decided_at = _now()
+        with self._conn:
+            cur = self._conn.execute(
+                "INSERT INTO decisions (claim_id, assessment_id, decided_at, handler, cause_code, "
+                "liability, agreed, reason) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                (
+                    claim_id,
+                    assessment_id,
+                    decided_at,
+                    body.handler,
+                    body.cause_code,
+                    body.liability,
+                    agreed,
+                    body.reason,
+                ),
+            )
+            self._conn.execute(
+                "UPDATE claims SET status = 'decided' WHERE claim_id = ?", (claim_id,)
+            )
+            self._add_audit_event(
+                claim_id,
+                body.handler,
+                "decision.confirmed" if agreed else "decision.overridden",
+                {
+                    "decision_id": cur.lastrowid,
+                    "assessment_id": assessment_id,
+                    "cause_code": body.cause_code,
+                    "liability": body.liability,
+                    "reason": body.reason,
+                },
+            )
+        assert cur.lastrowid is not None
+        return Decision(
+            id=cur.lastrowid,
+            claim_id=claim_id,
+            assessment_id=assessment_id,
+            decided_at=datetime.fromisoformat(decided_at),
+            handler=body.handler,
+            cause_code=body.cause_code,
+            liability=body.liability,
+            agreed=agreed,
+            reason=body.reason,
+        )
+
+    def decisions(self, claim_id: str) -> list[Decision]:
+        rows = self._conn.execute(
+            "SELECT * FROM decisions WHERE claim_id = ? ORDER BY id DESC", (claim_id,)
+        ).fetchall()
+        return [Decision.model_validate(dict(r)) for r in rows]
+
+    def workload(self) -> Workload:
+        q = self._conn.execute
+        by_status = {r[0]: r[1] for r in q("SELECT status, COUNT(*) FROM claims GROUP BY status")}
+        open_by_band = {
+            r[0]: r[1]
+            for r in q(
+                "SELECT a.priority_band, COUNT(*)" + CLAIMS_FROM + " WHERE c.status = 'triaged' "
+                "GROUP BY a.priority_band ORDER BY a.priority_band"
+            )
+        }
+        open_uncertain = q(
+            "SELECT COUNT(*)" + CLAIMS_FROM + " WHERE c.status = 'triaged' AND a.uncertain = 1"
+        ).fetchone()[0]
+        per_hour = [
+            HourCount(hour=r[0], received=r[1], decided=r[2])
+            for r in q(
+                "SELECT substr(received_at, 12, 2) AS hour, COUNT(*), "
+                "SUM(status = 'decided') FROM claims GROUP BY hour ORDER BY hour"
+            )
+        ]
+        # The latest decision per claim: did the handler confirm the AI?
+        n_decided, n_agreed = q(
+            "SELECT COUNT(*), SUM(d.agreed) FROM decisions d WHERE d.id = "
+            "(SELECT MAX(id) FROM decisions WHERE claim_id = d.claim_id)"
+        ).fetchone()
+        calls, failed, cost, latency = q(
+            "SELECT COUNT(*), SUM(outcome NOT IN ('ok', 'replayed')), SUM(cost_usd), "
+            "AVG(latency_ms) FROM llm_calls WHERE purpose = 'classify'"
+        ).fetchone()
+        n_triaged, n_fallback = q(
+            "SELECT COUNT(*), SUM(a.source != 'llm')" + CLAIMS_FROM + " WHERE a.id IS NOT NULL"
+        ).fetchone()
+        return Workload(
+            total=sum(by_status.values()),
+            by_status=by_status,
+            open_by_band=open_by_band,
+            open_uncertain=open_uncertain,
+            decisions=n_decided,
+            agreement_rate=(n_agreed / n_decided) if n_decided else None,
+            per_hour=per_hour,
+            ai=AIHealth(
+                llm_calls=calls,
+                failed_calls=failed or 0,
+                fallback_share=(n_fallback / n_triaged) if n_triaged else None,
+                total_cost_usd=cost or 0.0,
+                mean_latency_ms=latency,
+            ),
+        )
+
+    def query(self, spec: QuerySpec) -> QueryResult:
+        where, params = claim_query.where_clause(spec.filters)
+        n, aggregate = self._conn.execute(
+            claim_query.aggregate_sql(spec, CLAIMS_FROM, where), params
+        ).fetchone()
+        groups = []
+        if spec.group_by != "none":
+            rows = self._conn.execute(claim_query.group_sql(spec, CLAIMS_FROM, where), params)
+            groups = [Group(key=r["key"], value=r["value"]) for r in rows]
+        order, limit = claim_query.order_and_limit(spec)
+        rows = self._conn.execute(SUMMARY_SELECT + where + order, [*params, limit]).fetchall()
+        return QueryResult(
+            total_matching=n,
+            aggregate=aggregate,
+            groups=groups,
+            claims=[ClaimSummary.model_validate(dict(r)) for r in rows],
         )
 
     def llm_calls(self) -> list[dict]:

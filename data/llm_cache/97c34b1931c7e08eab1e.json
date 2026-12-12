@@ -1,0 +1,37 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "Which cyclist claims have a solicitor involved?"
+ },
+ "output": {
+  "interpretation": "Find claims involving a cyclist where the third party has a solicitor involved.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": null,
+   "status": null,
+   "cause_code": [
+    "PEDESTRIAN_CYCLIST"
+   ],
+   "liability": null,
+   "uncertain": null,
+   "vulnerable": null,
+   "injury": null,
+   "represented": true,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "none",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1301,
+ "output_tokens": 132
+}

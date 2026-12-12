@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "What is the total estimated cost of injury claims by third-party insurer?"
+ },
+ "output": {
+  "interpretation": "Calculate the total estimated cost of claims involving injury, grouped by third-party insurer.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": null,
+   "status": null,
+   "cause_code": null,
+   "liability": null,
+   "uncertain": null,
+   "vulnerable": null,
+   "injury": true,
+   "represented": null,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "tp_insurer",
+  "metric": "total_cost",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1307,
+ "output_tokens": 129
+}

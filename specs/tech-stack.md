@@ -46,6 +46,7 @@ Set by `LLM_MODE`:
 | `LLM_MODE` | `replay` | `live`, `replay` or `fake` |
 | `DATABASE_PATH` | `data/triage.db` | SQLite file |
 | `FEED_SPEED` | `60` | Simulator speed-up (60 = 1 real second per claim minute) |
+| `RESET_DB_ON_START` | `true` | Start with an empty database, since the feed replays from the first claim |
 
 ## Testing and quality
 

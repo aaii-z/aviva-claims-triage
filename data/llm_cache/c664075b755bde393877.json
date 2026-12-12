@@ -1,0 +1,37 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "Show high-value claims involving AXA this morning"
+ },
+ "output": {
+  "interpretation": "Retrieve claims with estimated cost 10000 or more involving third party insurer AXA received between 08:00 and 12:00 on 2026-03-23.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": null,
+   "status": null,
+   "cause_code": null,
+   "liability": null,
+   "uncertain": null,
+   "vulnerable": null,
+   "injury": null,
+   "represented": null,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": [
+    "AXA"
+   ],
+   "min_cost_gbp": 10000,
+   "max_cost_gbp": null,
+   "received_from": "2026-03-23T08:00:00Z",
+   "received_to": "2026-03-23T12:00:00Z"
+  },
+  "group_by": "none",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1303,
+ "output_tokens": 174
+}

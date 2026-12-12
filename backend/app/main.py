@@ -8,41 +8,47 @@ from pathlib import Path
 
 from fastapi import FastAPI
 
-from app.api import claims, feed, ws
+from app.api import claims, feed, questions, workload, ws
 from app.config import Settings
 from app.db.connection import connect
 from app.db.repository import ClaimRepository
 from app.feed.source import ReplaySimulator
+from app.llm.client import FakeLLM, LiveLLM, ReplayLLM, StructuredLLM
 from app.realtime.hub import ConnectionHub
+from app.services.decisions import DecisionService
 from app.services.ingest import IngestService, consume, pump
+from app.services.questions import QuestionService
 from app.services.triage import TriageService
 from app.triage.graph import build_graph
-from app.triage.llm import Classifier, FakeClassifier, LiveClassifier, ReplayClassifier
+from app.triage.llm import fake_classify_answer
 
 
-def build_classifier(settings: Settings) -> Classifier:
+def build_llm(settings: Settings) -> StructuredLLM:
     if settings.llm_mode == "live":
         if not settings.openrouter_api_key:
             raise RuntimeError("LLM_MODE=live needs OPENROUTER_API_KEY (see .env.example)")
-        return LiveClassifier(
-            settings.openrouter_api_key, settings.llm_model, settings.llm_cache_dir
-        )
+        return LiveLLM(settings.openrouter_api_key, settings.llm_model, settings.llm_cache_dir)
     if settings.llm_mode == "replay":
-        return ReplayClassifier(settings.llm_model, settings.llm_cache_dir)
-    return FakeClassifier()
+        return ReplayLLM(settings.llm_model, settings.llm_cache_dir)
+    return FakeLLM(fake_classify_answer)
 
 
-def create_app(settings: Settings | None = None, classifier: Classifier | None = None) -> FastAPI:
+def create_app(settings: Settings | None = None, llm: StructuredLLM | None = None) -> FastAPI:
     settings = settings or Settings.from_env()
 
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
+        if settings.reset_db_on_start and settings.database_path != ":memory:":
+            # The feed replays from the first claim on every start, so start clean too.
+            for suffix in ("", "-wal", "-shm"):
+                Path(settings.database_path + suffix).unlink(missing_ok=True)
         conn = connect(settings.database_path)
         repo = ClaimRepository(conn)
         hub = ConnectionHub()
         records = json.loads(Path(settings.claims_file).read_text())
         simulator = ReplaySimulator(records, speed=settings.feed_speed)
-        graph = build_graph(classifier or build_classifier(settings))
+        llm_client = llm or build_llm(settings)
+        graph = build_graph(llm_client)
         ingest = IngestService(repo, hub, TriageService(repo, hub, graph))
         queue: asyncio.Queue[dict] = asyncio.Queue()
         tasks = [
@@ -50,6 +56,9 @@ def create_app(settings: Settings | None = None, classifier: Classifier | None =
             asyncio.create_task(consume(queue, ingest)),
         ]
         app.state.repo, app.state.hub, app.state.simulator = repo, hub, simulator
+        app.state.decisions = DecisionService(repo, hub)
+        feed_date = min(r["enol_timestamp"] for r in records)[:10] if records else "unknown"
+        app.state.questions = QuestionService(repo, llm_client, feed_date)
         yield
         for task in tasks:
             task.cancel()
@@ -60,6 +69,8 @@ def create_app(settings: Settings | None = None, classifier: Classifier | None =
     app = FastAPI(title="ENOL Liability Triage", lifespan=lifespan)
     app.include_router(claims.router)
     app.include_router(feed.router)
+    app.include_router(workload.router)
+    app.include_router(questions.router)
     app.include_router(ws.router)
 
     @app.get("/api/health", tags=["health"])

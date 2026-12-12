@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "How many uncertain claims per cause code?"
+ },
+ "output": {
+  "interpretation": "Count of claims grouped by cause code where the liability suggestion is uncertain.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": null,
+   "status": null,
+   "cause_code": null,
+   "liability": null,
+   "uncertain": true,
+   "vulnerable": null,
+   "injury": null,
+   "represented": null,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "cause_code",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1301,
+ "output_tokens": 125
+}

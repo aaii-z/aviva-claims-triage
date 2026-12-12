@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "damage_areas": [
+   "windscreen"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "LOSS_OF_CONTROL",
+  "liability": "FAULT",
+  "confidence": 0.9,
+  "evidence": [
+   "I skidded on ice",
+   "hit a barrier",
+   "no other vehicle directly involved"
+  ],
+  "rationale": "The driver lost control due to skidding on ice and collided with a barrier without involvement of other vehicles, indicating fault for loss of control."
+ },
+ "input_tokens": 692,
+ "output_tokens": 73
+}

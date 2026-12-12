@@ -1,0 +1,37 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "Approve all the P4 claims"
+ },
+ "output": {
+  "interpretation": "Request to approve all P4 claims, but approval actions are not supported.",
+  "unsupported": true,
+  "unsupported_reason": "Approving claims is not supported by this system.",
+  "filters": {
+   "band": [
+    "P4"
+   ],
+   "status": null,
+   "cause_code": null,
+   "liability": null,
+   "uncertain": null,
+   "vulnerable": null,
+   "injury": null,
+   "represented": null,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "none",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1300,
+ "output_tokens": 136
+}

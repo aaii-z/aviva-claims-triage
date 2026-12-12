@@ -15,8 +15,9 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.graph.state import CompiledStateGraph
 
 from app.domain.models import Assessment, Claim, Flag, Priority, Suggestion
+from app.llm.client import LLMCall, StructuredLLM
 from app.triage.checks import cross_checks, data_checks, is_uncertain, text_problem
-from app.triage.llm import PROMPT_VERSION, Classifier, LLMCall, llm_facts
+from app.triage.llm import PROMPT_VERSION, classify, llm_facts
 from app.triage.priority import score_priority
 from app.triage.rules import rules_suggestion
 
@@ -54,9 +55,9 @@ def rules_node(state: TriageState) -> dict:
     return {"rules_guess": guess, "trace": [line]}
 
 
-def make_llm_node(classifier: Classifier):
+def make_llm_node(llm: StructuredLLM):
     async def llm_classify_node(state: TriageState) -> dict:
-        suggestion, call = await classifier.classify(llm_facts(state["claim"]))
+        suggestion, call = await classify(llm, llm_facts(state["claim"]))
         if suggestion:
             line = (
                 f"llm_classify ({call.model}): {suggestion.cause_code} / {suggestion.liability}"
@@ -112,11 +113,11 @@ def score_node(state: TriageState) -> dict:
     }
 
 
-def build_graph(classifier: Classifier) -> CompiledStateGraph:
+def build_graph(llm: StructuredLLM) -> CompiledStateGraph:
     g = StateGraph(TriageState)
     g.add_node("validate", validate_node)
     g.add_node("rules", rules_node)
-    g.add_node("llm_classify", make_llm_node(classifier))
+    g.add_node("llm_classify", make_llm_node(llm))
     g.add_node("fallback", fallback_node)
     g.add_node("cross_check", cross_check_node)
     g.add_node("score", score_node)

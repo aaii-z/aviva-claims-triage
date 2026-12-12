@@ -21,10 +21,10 @@ Deadline: submit by **Sun 13 Dec 2026, 11:45**.
 - [x] Structured LLM output (cause code, liability, confidence, evidence); `live` / `replay` / `fake` modes; every call logged
 
 ## Phase 3: Handler actions and questions
-- [ ] Confirm or override a suggestion (override needs a reason); status new → triaged → decided
-- [ ] Append-only audit trail per claim
-- [ ] Question box: LLM fills a typed `QuerySpec`, code runs parameterised SQL; never LLM-written SQL
-- [ ] Workload endpoint: counts by status and band, claims per hour
+- [x] Confirm or override a suggestion (override needs a reason); status new → triaged → decided
+- [x] Append-only audit trail per claim
+- [x] Question box: LLM fills a typed `QuerySpec`, code runs parameterised SQL; never LLM-written SQL
+- [x] Workload endpoint: counts by status and band, claims per hour
 
 ## Phase 4: Dashboard (React)
 - [ ] Live priority queue over WebSocket

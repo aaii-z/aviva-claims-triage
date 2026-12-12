@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Cyclist entered the carriageway unexpectedly; minor contact occurred.",
+  "damage_areas": [
+   "offside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "SIDE_SWIPE",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "Cyclist entered the carriageway unexpectedly",
+   "minor contact occurred"
+  ],
+  "rationale": "The contact involved a cyclist entering the carriageway unexpectedly, suggesting a side swipe. Liability is split due to the cyclist's unexpected entry and the contact."
+ },
+ "input_tokens": 688,
+ "output_tokens": 73
+}

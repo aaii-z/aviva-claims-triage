@@ -20,6 +20,7 @@ class Settings:
     llm_model: str = "openai/gpt-4.1-mini"
     openrouter_api_key: str = ""
     llm_cache_dir: Path = DATA_DIR / "llm_cache"
+    reset_db_on_start: bool = False
 
     @classmethod
     def from_env(cls) -> "Settings":
@@ -35,4 +36,5 @@ class Settings:
             llm_model=os.getenv("LLM_MODEL", cls.llm_model),
             openrouter_api_key=os.getenv("OPENROUTER_API_KEY", ""),
             llm_cache_dir=Path(os.getenv("LLM_CACHE_DIR", str(DATA_DIR / "llm_cache"))),
+            reset_db_on_start=os.getenv("RESET_DB_ON_START", "true").lower() == "true",
         )

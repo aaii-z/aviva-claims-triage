@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "Traffic came to a sudden stop causing a multi-car shunt on the motorway.",
+  "damage_areas": [
+   "boot lid"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 2,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "MULTI_VEHICLE",
+  "liability": "SPLIT",
+  "confidence": 0.8,
+  "evidence": [
+   "Traffic came to a sudden stop",
+   "multi-car shunt",
+   "motorway"
+  ],
+  "rationale": "The incident involved multiple vehicles in a shunt on the motorway, indicating a multi-vehicle cause. Liability is split due to the complexity and involvement of several parties."
+ },
+ "input_tokens": 691,
+ "output_tokens": 80
+}

@@ -1,0 +1,35 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "Show claims where the recommended liability outcome is uncertain"
+ },
+ "output": {
+  "interpretation": "Filter claims where the recommended liability outcome is marked as uncertain.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": null,
+   "status": null,
+   "cause_code": null,
+   "liability": null,
+   "uncertain": true,
+   "vulnerable": null,
+   "injury": null,
+   "represented": null,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "none",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1303,
+ "output_tokens": 122
+}

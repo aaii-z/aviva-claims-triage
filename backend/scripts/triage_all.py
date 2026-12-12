@@ -13,7 +13,7 @@ from statistics import mean
 
 from app.config import Settings
 from app.domain.models import Claim
-from app.main import build_classifier
+from app.main import build_llm
 from app.triage.graph import build_graph, run_triage
 
 
@@ -31,7 +31,7 @@ async def main() -> None:
         llm_mode=args.mode or settings.llm_mode,
         llm_model=args.model or settings.llm_model,
     )
-    graph = build_graph(build_classifier(settings))
+    graph = build_graph(build_llm(settings))
     claims = [Claim.model_validate(r) for r in json.loads(Path(settings.claims_file).read_text())]
 
     limit = asyncio.Semaphore(args.concurrency)

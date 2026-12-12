@@ -1,0 +1,37 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "question-v1",
+ "facts": {
+  "question": "Show P1 claims with an injury"
+ },
+ "output": {
+  "interpretation": "Retrieve all claims with priority band P1 where there is an injury.",
+  "unsupported": false,
+  "unsupported_reason": null,
+  "filters": {
+   "band": [
+    "P1"
+   ],
+   "status": null,
+   "cause_code": null,
+   "liability": null,
+   "uncertain": null,
+   "vulnerable": null,
+   "injury": true,
+   "represented": null,
+   "drivable": null,
+   "commercial": null,
+   "tp_insurer": null,
+   "min_cost_gbp": null,
+   "max_cost_gbp": null,
+   "received_from": null,
+   "received_to": null
+  },
+  "group_by": "none",
+  "metric": "count",
+  "sort": "priority",
+  "limit": 20
+ },
+ "input_tokens": 1301,
+ "output_tokens": 126
+}

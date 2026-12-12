@@ -1,0 +1,26 @@
+{
+ "model": "openai/gpt-4.1-mini",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "While turning right at a junction, another vehicle emerged and we collided.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 2,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "JUNCTION_TURNING",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "turning right at a junction",
+   "another vehicle emerged",
+   "we collided"
+  ],
+  "rationale": "The collision occurred at a junction during a turn involving another vehicle emerging, which typically results in shared liability. The circumstances do not clearly assign fault to either party."
+ },
+ "input_tokens": 691,
+ "output_tokens": 78
+}

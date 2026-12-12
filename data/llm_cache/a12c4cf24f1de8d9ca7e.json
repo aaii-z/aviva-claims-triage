@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 1,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REVERSING",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "While reversing out of a driveway",
+   "contact occurred with a passing vehicle"
+  ],
+  "rationale": "The incident occurred while reversing, which is typically a reversing maneuver. The presence of a third-party vehicle suggests a possible shared or unclear liability."
+ },
+ "input_tokens": 689,
+ "output_tokens": 72
+}

@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "While reversing out of a driveway, contact occurred with a passing vehicle.",
+  "damage_areas": [
+   "nearside wing"
+  ],
+  "third_party_present": true,
+  "third_party_vehicles": 2,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REVERSING",
+  "liability": "SPLIT",
+  "confidence": 0.7,
+  "evidence": [
+   "While reversing out of a driveway",
+   "contact occurred with a passing vehicle"
+  ],
+  "rationale": "The incident occurred during reversing, which is often a fault for the reversing driver, but the presence of third-party vehicles and lack of police report suggest some uncertainty, leading to a split liability."
+ },
+ "input_tokens": 691,
+ "output_tokens": 82
+}

@@ -1,0 +1,25 @@
+{
+ "model": "openai/gpt-4.1-nano",
+ "prompt_version": "classify-v1",
+ "facts": {
+  "circumstances_text": "I skidded on ice and hit a barrier; no other vehicle directly involved.",
+  "damage_areas": [
+   "rear bumper"
+  ],
+  "third_party_present": false,
+  "third_party_vehicles": 0,
+  "police_reported": false
+ },
+ "output": {
+  "cause_code": "REAR_END",
+  "liability": "NON_FAULT",
+  "confidence": 0.8,
+  "evidence": [
+   "skidded on ice",
+   "hit a barrier"
+  ],
+  "rationale": "The driver lost control due to icy conditions and hit a barrier, with no other vehicle involved. This suggests the incident was caused by external conditions, not another vehicle."
+ },
+ "input_tokens": 692,
+ "output_tokens": 73
+}
