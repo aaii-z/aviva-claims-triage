@@ -25,6 +25,7 @@ export default function App() {
         handler={handler}
         onHandlerChange={setHandler}
         claimsSeen={claims.length}
+        llmMode={workload?.ai.mode}
       />
       <WorkloadBar workload={workload} />
       <QuestionBox onSelect={setSelectedId} />

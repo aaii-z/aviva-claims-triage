@@ -66,6 +66,7 @@ def create_app(settings: Settings | None = None, llm: StructuredLLM | None = Non
         ]
         app.state.repo, app.state.hub, app.state.simulator = repo, hub, simulator
         app.state.decisions = DecisionService(repo, hub)
+        app.state.llm_mode = settings.llm_mode
         feed_date = min(r["enol_timestamp"] for r in records)[:10] if records else "unknown"
         app.state.questions = QuestionService(repo, llm_client, feed_date)
         yield

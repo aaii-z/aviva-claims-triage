@@ -215,6 +215,7 @@ class AIHealth(BaseModel):
     fallback_share: float | None  # share of triaged claims that used the keyword fallback
     total_cost_usd: float
     mean_latency_ms: float | None
+    mode: Literal["live", "replay", "fake"] = "live"  # replay: saved replies, so no cost
 
 
 class Workload(BaseModel):

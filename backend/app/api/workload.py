@@ -1,6 +1,6 @@
 from typing import Annotated
 
-from fastapi import APIRouter, Depends
+from fastapi import APIRouter, Depends, Request
 
 from app.api.deps import get_repo
 from app.db.repository import ClaimRepository
@@ -10,5 +10,9 @@ router = APIRouter(prefix="/api/workload", tags=["workload"])
 
 
 @router.get("")
-async def workload(repo: Annotated[ClaimRepository, Depends(get_repo)]) -> Workload:
-    return repo.workload()
+async def workload(
+    request: Request, repo: Annotated[ClaimRepository, Depends(get_repo)]
+) -> Workload:
+    result = repo.workload()
+    result.ai.mode = request.app.state.llm_mode
+    return result

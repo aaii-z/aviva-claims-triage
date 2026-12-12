@@ -108,7 +108,10 @@ export function ClaimDetail({ claimId, status, version, handler, onDecided }: Pr
                 <strong>{CAUSE_LABELS[s.cause_code]}</strong>, {LIABILITY_LABELS[s.liability]}
                 <span className="muted small">
                   {' '}
-                  confidence {percent(s.confidence)},{' '}
+                  <span title="Reported by the model itself, not a measured probability">
+                    model-reported confidence {percent(s.confidence)} (uncalibrated)
+                  </span>
+                  ,{' '}
                   {assessment.source === 'llm' ? assessment.model : 'keyword rules (model unavailable)'}
                 </span>
               </div>

@@ -88,6 +88,13 @@ def test_evidence_match_ignores_case_and_spacing(records):
     assert cross_checks(claim, llm, _suggest(C.REAR_END), from_llm=True) == []
 
 
+def test_blank_evidence_is_missing(records):
+    claim = plain_claim(records[0], **{"damage.areas": ["rear bumper"]})
+    llm = _suggest(C.REAR_END, Liability.NON_FAULT, evidence=["   ", "."])
+    flags = cross_checks(claim, llm, _suggest(C.REAR_END), from_llm=True)
+    assert _codes(flags) == {"EVIDENCE_NOT_IN_TEXT"}
+
+
 def test_information_flags_do_not_make_uncertain(records):
     claim = plain_claim(records[0], **{"damage.estimated_repair_cost_gbp": None, "attachments": []})
     assert not is_uncertain(data_checks(claim))

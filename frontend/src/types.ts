@@ -140,6 +140,7 @@ export interface Workload {
     fallback_share: number | null
     total_cost_usd: number
     mean_latency_ms: number | null
+    mode: 'live' | 'replay' | 'fake'
   }
 }
 

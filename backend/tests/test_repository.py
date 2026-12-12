@@ -4,6 +4,7 @@ import pytest
 
 from app.db.connection import migrate
 from app.domain.models import Claim, ClaimStatus
+from tests.helpers import plain_claim
 
 
 def test_add_then_get_round_trip(repo, records):
@@ -19,6 +20,13 @@ def test_flat_columns_match_the_record(repo, records):
     assert summary.vulnerable == claim.customer.vulnerability_flag
     assert summary.tp_insurer == claim.third_party.insurer
     assert summary.status == ClaimStatus.NEW
+
+
+def test_injury_column_counts_third_party_injury(repo, records):
+    # The question box filters on this column; it must match the priority score's rule.
+    claim = plain_claim(records[0], **{"third_party.injury_indicated": True})
+    repo.add(claim)
+    assert repo.get_summary(claim.claim_id).injury is True
 
 
 def test_duplicate_insert_keeps_one_row_and_one_audit_event(repo, records):

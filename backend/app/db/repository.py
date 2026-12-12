@@ -60,7 +60,8 @@ class ClaimRepository:
                     _now(),
                     claim.incident.location,
                     claim.customer.vulnerability_flag,
-                    claim.bodily_injury.present,
+                    # Same rule as the priority score: either side's injury counts.
+                    claim.bodily_injury.present or claim.third_party.injury_indicated,
                     claim.third_party.represented,
                     claim.vehicle.drivable,
                     claim.vehicle.commercial_use,

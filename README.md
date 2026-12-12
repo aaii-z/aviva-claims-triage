@@ -61,7 +61,7 @@ Set `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` and `LANGFUSE_BASE_URL` in `.en
 ## Check it
 
 ```bash
-cd backend && uv run ruff check . && uv run pytest          # 85 tests
+cd backend && uv run ruff check . && uv run pytest          # 88 tests
 cd frontend && npm run typecheck && npm run lint && npm test && npm run build
 cd backend && uv run python -m scripts.evaluate             # accuracy vs labelled sets, offline
 ```

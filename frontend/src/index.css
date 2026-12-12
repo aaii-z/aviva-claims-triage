@@ -167,6 +167,22 @@ code {
   background: var(--p2);
 }
 
+.mode {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  border: 1px solid rgb(255 255 255 / 50%);
+}
+
+.mode.live {
+  background: #6d28d9;
+  border-color: #6d28d9;
+}
+
+.feed-done {
+  font-weight: 600;
+}
+
 .feed,
 .handler {
   display: flex;

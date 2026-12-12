@@ -126,6 +126,7 @@ def test_workload(ready):
     assert sum(h["received"] for h in w["per_hour"]) == 50
     assert sum(h["decided"] for h in w["per_hour"]) == 2
     assert w["ai"]["llm_calls"] == 50 and w["ai"]["failed_calls"] == 0
+    assert w["ai"]["mode"] == "fake"  # the dashboard shows "no model cost" outside live mode
 
 
 def _question_client(answer):

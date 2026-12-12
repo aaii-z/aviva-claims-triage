@@ -83,7 +83,8 @@ def cross_checks(
         )
     if from_llm:
         text = _normalise(claim.incident.circumstances_text)
-        missing = [q for q in suggestion.evidence if _normalise(q) not in text]
+        # An empty quote is a substring of any text, so it must count as missing.
+        missing = [q for q in suggestion.evidence if not _normalise(q) or _normalise(q) not in text]
         if missing or not suggestion.evidence:
             flags.append(
                 Flag(

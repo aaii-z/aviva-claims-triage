@@ -39,9 +39,13 @@ export function WorkloadBar({ workload }: { workload: Workload | null }) {
         <span>
           {ai.llm_calls} calls, {ai.failed_calls} failed
         </span>
-        <span>
-          ${ai.total_cost_usd.toFixed(3)}, {ai.mean_latency_ms ? Math.round(ai.mean_latency_ms) : 0} ms avg
-        </span>
+        {ai.mode === 'live' ? (
+          <span>
+            ${ai.total_cost_usd.toFixed(3)}, {ai.mean_latency_ms ? Math.round(ai.mean_latency_ms) : 0} ms avg
+          </span>
+        ) : (
+          <span>{ai.mode === 'replay' ? 'replay: saved replies, no model cost' : 'test stub, no model'}</span>
+        )}
         <span>fallback {percent(ai.fallback_share)}</span>
       </div>
     </section>

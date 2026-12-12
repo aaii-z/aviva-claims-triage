@@ -10,9 +10,16 @@ interface Props {
   handler: string
   onHandlerChange: (name: string) => void
   claimsSeen: number
+  llmMode?: 'live' | 'replay' | 'fake'
 }
 
-export function Header({ connected, handler, onHandlerChange, claimsSeen }: Props) {
+const MODE_LABELS = {
+  live: 'AI: live model',
+  replay: 'AI: replay (saved replies)',
+  fake: 'AI: test stub',
+}
+
+export function Header({ connected, handler, onHandlerChange, claimsSeen, llmMode }: Props) {
   const [feed, setFeed] = useState<FeedStatus | null>(null)
 
   // Refresh the feed status whenever a new claim arrives (or we reconnect).
@@ -27,15 +34,18 @@ export function Header({ connected, handler, onHandlerChange, claimsSeen }: Prop
       <div className="brand">
         <h1>ENOL Liability Triage</h1>
         <span className={`live ${connected ? 'on' : 'off'}`} role="status">
-          {connected ? 'Live' : 'Reconnecting…'}
+          {connected ? 'Connected' : 'Reconnecting…'}
         </span>
+        {llmMode && <span className={`mode ${llmMode}`}>{MODE_LABELS[llmMode]}</span>}
       </div>
 
       <div className="feed" aria-label="Claim feed simulator">
         <span className="feed-label">
           Feed {feed ? `${feed.sent}/${feed.total}` : '–'}
         </span>
-        {feed?.playing ? (
+        {feed && feed.total > 0 && feed.sent === feed.total ? (
+          <span className="feed-done">Feed complete</span>
+        ) : feed?.playing ? (
           <button type="button" onClick={() => run(api.pause())}>
             Pause
           </button>
