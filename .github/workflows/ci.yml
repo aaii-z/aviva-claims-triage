@@ -69,7 +69,7 @@ jobs:
         run: |
           ghcr="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}"
           for app in backend frontend; do
-            name="aviva-claims-triage-$app"
+            name="claims-triage-$app"
             tags="$ghcr/$name:latest,$ghcr/$name:$GITHUB_SHA"
             if [ "$HUB_ON" = "true" ]; then
               tags="$tags,docker.io/${HUB_USER,,}/$name:latest,docker.io/${HUB_USER,,}/$name:$GITHUB_SHA"
