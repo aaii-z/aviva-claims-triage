@@ -85,7 +85,7 @@ GitHub Actions runs the same checks on every push (`.github/workflows/ci.yml`) a
 | 4. Priority and reasons | Points table in `backend/app/triage/priority.py`; every claim lists its reasons |
 | 5. Update and confirm decisions | Decision form. An override needs a reason. History is kept. |
 | 6. Workload overview | Counts by band and status, claims per hour, agreement rate, AI cost and failures |
-| 7. Free-text questions | The LLM fills a typed query spec; our code runs parameterised SQL and writes the answer |
+| 7. Free-text questions | Typed, or spoken with the microphone button (browser speech recognition). The LLM fills a typed query spec; our code runs parameterised SQL and writes the answer |
 | Real-time | WebSocket push (`claim.received`, `claim.updated`), reconnect with reload |
 | Audit | Append-only `audit_events` table (database triggers block edits) |
 

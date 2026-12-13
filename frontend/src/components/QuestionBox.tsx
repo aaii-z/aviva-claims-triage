@@ -5,6 +5,17 @@ import { money } from '../format'
 import type { Answer } from '../types'
 import { BandBadge } from './Badges'
 
+// Browser speech recognition (Chrome, Edge, Safari). Not in the TypeScript DOM types yet.
+type Recognition = {
+  lang: string
+  onresult: (e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void
+  onend: () => void
+  start: () => void
+}
+const SpeechRecognition = (window as unknown as Record<string, (new () => Recognition) | undefined>)[
+  'SpeechRecognition' in window ? 'SpeechRecognition' : 'webkitSpeechRecognition'
+]
+
 const EXAMPLES = [
   'Show claims where the recommended liability outcome is uncertain',
   'High-value claims with Hastings this morning',
@@ -16,6 +27,18 @@ export function QuestionBox({ onSelect }: { onSelect: (claimId: string) => void 
   const [answer, setAnswer] = useState<Answer | null>(null)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [listening, setListening] = useState(false)
+
+  // Fills the box only; the handler checks the text and presses Ask.
+  const listen = () => {
+    if (!SpeechRecognition) return
+    const rec = new SpeechRecognition()
+    rec.lang = 'en-GB'
+    rec.onresult = (e) => setQuestion(e.results[0][0].transcript)
+    rec.onend = () => setListening(false)
+    setListening(true)
+    rec.start()
+  }
 
   const ask = async (q: string) => {
     if (!q.trim()) return
@@ -51,6 +74,28 @@ export function QuestionBox({ onSelect }: { onSelect: (claimId: string) => void 
           placeholder='Ask about the claims, e.g. "P1 claims with an injury"'
           maxLength={500}
         />
+        {SpeechRecognition && (
+          <button
+            type="button"
+            className={listening ? 'mic listening' : 'mic'}
+            onClick={listen}
+            disabled={listening}
+            aria-label="Speak your question"
+            title="Speak your question (uses the browser's speech recognition)"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path
+                d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0M12 17v4m-4 0h8"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+            {listening && <span>Listening…</span>}
+          </button>
+        )}
         <button type="submit" className="primary" disabled={busy || !question.trim()}>
           {busy ? 'Asking…' : 'Ask'}
         </button>

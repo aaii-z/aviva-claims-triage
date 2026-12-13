@@ -309,6 +309,22 @@ code {
   flex: 1;
 }
 
+.mic {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+}
+
+.mic:hover {
+  color: var(--blue);
+}
+
+.mic.listening {
+  border-color: #b42318;
+  color: #b42318;
+}
+
 .examples {
   display: flex;
   flex-wrap: wrap;
