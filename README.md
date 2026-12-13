@@ -66,6 +66,8 @@ cd frontend && npm run typecheck && npm run lint && npm test && npm run build
 cd backend && uv run python -m scripts.evaluate             # accuracy vs labelled sets, offline
 ```
 
+GitHub Actions runs the same checks on every push (`.github/workflows/ci.yml`) and publishes both Docker images to GitHub's registry (ghcr.io), and to Docker Hub when the repo has `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` secrets.
+
 ## What is in it
 
 | Brief | Where |

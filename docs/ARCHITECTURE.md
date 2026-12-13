@@ -180,6 +180,6 @@ React + TypeScript + Vite with plain CSS. There is no state library and no UI ki
 | In-process WebSocket hub | Redis pub/sub, so several API servers can push the same events |
 | Handler name typed in the header | Sign-in through the identity provider (Entra ID), roles for handler and team lead |
 | Last decision wins if two handlers act at once | Claim assignment or a version check that returns 409 Conflict |
-| Docker Compose on one machine | Images in a registry, deployed to a managed platform (for example Azure Container Apps), and a CI pipeline that runs the tests and the evaluation |
+| Docker Compose on one machine; CI runs the tests and the evaluation and pushes images to ghcr.io | Deployed from the registry to a managed platform (for example Azure Container Apps), with a live-model evaluation before each release |
 | OpenRouter | The approved provider (for example Azure OpenAI in a UK region), with a data agreement |
 | Cost and latency in a table, optional Langfuse traces | Self-hosted Langfuse inside the company network, plus alerts on failure rate and agreement rate |
