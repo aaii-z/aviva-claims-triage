@@ -1,5 +1,12 @@
 # Architecture
 
+**TL;DR**
+- **Flow:** claim feed → queue → triage → SQLite → dashboard, all in one backend process. Dashboards update live over WebSocket.
+- **Triage:** a LangGraph pipeline: validate, rules, LLM suggestion, cross-checks, priority score.
+- **Safe by design:** priority is a points table, not the LLM. The LLM only suggests; a handler confirms or overrides with a reason, and every step is in the audit trail.
+- **Question box:** the LLM fills a typed query; it never writes SQL.
+- **Ready to grow:** the feed, LLM client and WebSocket hub sit behind small interfaces, and all SQL is in one place. Each can be swapped for its production version ([Pilot vs production](#pilot-vs-production)).
+
 ## The big picture
 
 ![Architecture: feed, queue, services, repository, SQLite, LLM and the React dashboard](architecture.png)
@@ -108,7 +115,7 @@ The queue is ordered by band, then score, then oldest first. Every claim shows i
 
 The danger with "ask a question about the data" is letting an LLM write SQL. So it doesn't:
 
-1. The model fills a typed `QuerySpec`. It has filters from fixed lists (band, cause, liability, uncertain, injury, insurer, cost range, time range…), an optional group-by, a metric, a sort, a limit of at most 50, and a one-line "how I read your question".
+1. The model fills a typed `QuerySpec`. It has filters from fixed lists (band, cause, liability, uncertain, injury, insurer, cost range, time range…). It also has an optional group-by, a metric, a sort, a limit of at most 50, and a one-line "how I read your question".
 2. Our code turns that spec into **parameterised SQL** from a whitelist of columns.
 3. **Our code writes the answer text from the results**, so the numbers can't be invented.
 4. The response shows the spec next to the answer, so the handler can see exactly what was searched.
