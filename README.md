@@ -1,5 +1,12 @@
 # ENOL Liability Triage
 
+**TL;DR**
+- **What:** claims ranked P1 to P4 with their reasons, plus an AI-suggested cause code and liability with quoted evidence. The handler decides.
+- **Run:** `docker compose up --build`, then open http://localhost:8080. Replay mode by default, so no API key is needed.
+- **Stack:** FastAPI, LangGraph, SQLite, React + TypeScript, WebSocket.
+- **Result:** gpt-4.1-mini gets cause and liability both acceptable on **19 of 20** new claim texts (95%), for about $0.40 per 1,000 claims.
+- **Quality:** 88 backend tests and the evaluation run in CI. Every step is audited, and the LLM never writes SQL.
+
 A live triage dashboard for motor liability handlers. New online claims (ENOL) arrive on a feed. Each one gets:
 - a **priority** from transparent rules, with its reasons;
 - an **AI-suggested cause code and liability**, with the evidence quoted from the claim;
